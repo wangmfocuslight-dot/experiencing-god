@@ -1,0 +1,1718 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>《不再一样》第1单元 · 个人学习进度表（含金句背诵检查）</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%93%96%3C/text%3E%3C/svg%3E">
+<style>
+:root{
+  --bg:#f3f5f4;--surface:#ffffff;--ink:#1d2a2a;--muted:#5c6b6b;--line:#d5dddb;
+  --accent:#1f5c58;--accent-ink:#ffffff;--warn:#9a5b12;--warn-bg:#fbefd9;
+  --s0:#e6ebea;--s1:#e8c46a;--s2:#2f7d6e;
+  box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light;
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --bg:#121a1a;--surface:#1b2626;--ink:#e6eeec;--muted:#9db0ad;--line:#2f3f3e;
+    --accent:#6cc2b4;--accent-ink:#0d1a19;--warn:#f0c479;--warn-bg:#3a2d14;
+    --s0:#2a3837;--s1:#c9a24a;--s2:#4fae9b;color-scheme:dark;
+  }
+}
+*,*::before,*::after{box-sizing:inherit}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,sans-serif}
+main{max-width:860px;margin:0 auto;padding:22px 16px 64px}
+h1{font-size:1.5rem;line-height:1.25;margin:0 0 6px;font-weight:700}
+h2{font-size:1.1rem;margin:0 0 10px;display:flex;align-items:center;justify-content:space-between;gap:8px}
+p{margin:0}
+.sub{color:var(--muted);font-size:.94rem}
+.panel{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px;margin-top:16px}
+.days{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px}
+.day{padding:8px 14px;border-radius:8px;border:1px solid var(--line);background:var(--surface);color:var(--ink);font:inherit;cursor:pointer;font-size:.95rem;display:inline-flex;align-items:center;gap:6px}
+.day[aria-pressed="true"]{background:var(--accent);color:var(--accent-ink);border-color:var(--accent);font-weight:600}
+.day .tag-done{font-size:.75rem;padding:1px 5px;border-radius:4px;background:rgba(47,125,110,.15);color:var(--s2)}
+.day[aria-pressed="true"] .tag-done{background:rgba(255,255,255,.22);color:var(--accent-ink)}
+textarea{width:100%;padding:10px 12px;font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;min-height:92px;resize:vertical;line-height:1.5}
+.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+button{font:inherit;cursor:pointer}
+.btn{padding:9px 15px;border-radius:8px;border:1px solid var(--accent);background:var(--accent);color:var(--accent-ink);font-weight:600;font-size:.92rem}
+.btn-ghost{padding:8px 13px;border-radius:8px;border:1px solid var(--line);background:transparent;color:var(--ink);font-size:.88rem}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.item{padding:11px 0;border-bottom:1px solid var(--line)}
+.item:last-child{border-bottom:0}
+.item-main{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.ref{display:flex;flex-wrap:wrap;align-items:center;gap:6px;color:var(--muted);font-size:.82rem;margin-top:5px}
+.v-pill{display:inline-flex;align-items:center;gap:3px;padding:2px 8px;border-radius:6px;border:1px solid var(--line);background:var(--bg);color:var(--accent);font-size:.8rem;font-weight:500;cursor:pointer;transition:background .15s,border-color .15s}
+.v-pill:hover{border-color:var(--accent)}
+.v-pill[aria-expanded="true"]{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}
+.v-drawer{margin-top:9px;padding:10px 12px;border-radius:8px;background:var(--bg);border-left:3px solid var(--accent);font-size:.9rem;line-height:1.65}
+.v-drawer-hd{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:4px;font-weight:600;color:var(--accent);font-size:.86rem}
+.v-close{border:none;background:none;color:var(--muted);font-size:.8rem;padding:2px 6px;border-radius:4px}
+.v-close:hover{color:var(--ink);background:rgba(128,128,128,.12)}
+.cell{flex:none;width:44px;height:44px;border-radius:50%;border:2px solid var(--line);background:var(--s0);color:var(--ink);font-size:1.15rem;line-height:1}
+.cell[data-v="1"]{background:var(--s1);border-color:var(--s1);color:#2b2205}
+.cell[data-v="2"]{background:var(--s2);border-color:var(--s2);color:#fff}
+.key{display:flex;gap:14px;flex-wrap:wrap;margin-top:10px;color:var(--muted);font-size:.88rem}
+.overview-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:10px;margin-top:12px}
+.ov-card{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px;text-align:center;cursor:pointer}
+.ov-card.active{border-color:var(--accent);box-shadow:0 0 0 1px var(--accent)}
+.ov-card .ov-lbl{font-size:.85rem;color:var(--muted)}
+.ov-card .ov-val{font-size:1.25rem;font-weight:700;margin:2px 0 4px}
+.mini{height:6px;border-radius:3px;background:var(--s0);overflow:hidden}
+.mini>i{display:block;height:100%;background:var(--s2);transition:width .25s}
+.team{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.team strong{font-size:2rem;line-height:1}
+.bar{flex:1 1 200px;height:12px;border-radius:6px;background:var(--s0);overflow:hidden}
+.bar>i{display:block;height:100%;background:var(--s2);transition:width .25s}
+.follow{background:var(--warn-bg);border-color:var(--warn)}
+.follow ul{margin:6px 0 0;padding-left:20px}
+.verse-box{background:var(--bg);border-left:4px solid var(--accent);padding:10px 14px;border-radius:0 8px 8px 0;margin-top:12px;font-size:.92rem}
+.verse-box cite{display:block;margin-top:4px;font-style:normal;color:var(--muted);font-size:.82rem}
+#msg{color:var(--s2);font-weight:500;min-height:1.4em;margin-top:8px;font-size:.9rem}
+#verseMem .vtabs{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0}
+.phr{margin:8px 0;padding:6px 14px;border-radius:8px;background:var(--bg);border-left:3px solid var(--accent);font-size:1.15rem;line-height:1.9}
+.czline{font-size:1.15rem;line-height:2.7;margin:8px 0}
+.cz{font:inherit;padding:2px 6px;border:0;border-bottom:2px solid var(--accent);background:var(--bg);color:var(--ink);text-align:center;border-radius:4px 4px 0 0;min-width:3em}
+.cz.ok{border-bottom-color:var(--s2);background:rgba(47,125,110,.18)}
+.cz.bad{border-bottom:2px dashed #b4432f;background:var(--warn-bg)}
+.rs{font-size:1.15rem;line-height:2;margin-top:10px}
+.miss{background:var(--warn-bg);color:var(--warn);text-decoration:underline wavy;text-underline-offset:5px}
+.chk{list-style:none;margin:6px 0 0;padding:0}
+.chk li{padding:3px 0;color:var(--muted)}
+.chk li.done{color:var(--s2);font-weight:600}
+.vplan{margin:6px 0 0;padding-left:20px;color:var(--muted);font-size:.9rem}
+.vplan li[aria-current]{color:var(--ink);font-weight:600}
+.masked{filter:blur(7px);user-select:none}
+.vin{width:100%;padding:10px 12px;font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0}
+.chip{padding:8px 12px;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font:inherit;font-size:1.05rem;cursor:pointer}
+.chip.bad{border:2px dashed #b4432f;background:var(--warn-bg)}
+.srt-ans{min-height:56px;padding:8px;border:2px dashed var(--line);border-radius:10px;margin-top:8px}
+.srt-ans .chip{background:var(--surface);border:1px solid var(--accent)}
+.srt-ans .chip.bad{border:2px dashed #b4432f;background:var(--warn-bg)}
+.pic{display:block;width:100%;height:auto;border-radius:12px;border:1px solid var(--line);background:#cdeefa;margin-top:8px}
+.pic text{font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,sans-serif}
+.pic .part{cursor:pointer;outline:none}
+.pic .part:hover{filter:brightness(1.08)}
+.pic .part:focus-visible,.pic .lbl:focus-visible{outline:3px solid #f2c14e}
+.pic .part.hl{filter:drop-shadow(0 0 7px #ffd54a) drop-shadow(0 0 3px #fff)}
+.pic .lbl{cursor:pointer}
+.pic .lbl rect{fill:#fffdf5;stroke:#7a5230;stroke-width:1.2}
+.pic .lbl text{fill:#2a1d10;font-size:14px;font-weight:500}
+.pic .lbl.on rect{fill:#fff3c4}
+.pic .num{display:none}
+.pic.recall .lbl:not(.on) .full{display:none}
+.pic.recall .lbl:not(.on) .num{display:inline}
+.pic .ld{stroke:#6b4a2b;stroke-width:1.3;fill:none;stroke-dasharray:3 3}
+.pic .sway{transform-box:fill-box;transform-origin:50% 40%;animation:sway 4.5s ease-in-out infinite alternate}
+.pic .bob{animation:bob 3.2s ease-in-out infinite alternate}
+.pic .sap{stroke-dasharray:6 10;animation:flow 2.4s linear infinite}
+.pic .sun{animation:glow 3s ease-in-out infinite alternate}
+.pic .cloud{animation:drift 20s ease-in-out infinite alternate}
+.pic .fall{animation:fall 7s ease-in infinite}
+@keyframes sway{from{transform:rotate(-4deg)}to{transform:rotate(4deg)}}
+@keyframes bob{from{transform:translateY(0)}to{transform:translateY(2.5px)}}
+@keyframes flow{to{stroke-dashoffset:-64}}
+@keyframes glow{from{opacity:.7}to{opacity:1}}
+@keyframes drift{from{transform:translateX(0)}to{transform:translateX(34px)}}
+@keyframes fall{0%{transform:translate(0,0) rotate(0);opacity:1}85%{opacity:1}100%{transform:translate(-26px,96px) rotate(150deg);opacity:0}}
+@media (prefers-reduced-motion:reduce){.pic .sway,.pic .bob,.pic .sap,.pic .sun,.pic .cloud,.pic .fall{animation:none}}
+@media (prefers-reduced-motion:reduce){.bar>i,.mini>i{transition:none}}
+@media print{
+  .days,.btn,.btn-ghost,#msg,.key,.v-close{display:none!important}
+  .panel{border:1px solid #ccc;break-inside:avoid}
+}
+
+.sync-panel{margin-top:14px;padding:12px 16px}
+.sync-top{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.sync-state{display:flex;align-items:center;gap:8px;font-size:.9rem;min-width:0}
+.sync-dot{width:9px;height:9px;border-radius:50%;flex:none;background:var(--muted)}
+.sync-dot.ok{background:var(--s2)}
+.sync-dot.busy{background:var(--s1)}
+.sync-dot.err{background:#b4432f}
+.sync-email{font-weight:600;color:var(--ink);word-break:break-all}
+.sync-actions{display:flex;gap:6px;flex-wrap:wrap;align-items:center}
+.sync-body{margin-top:12px;padding-top:12px;border-top:1px dashed var(--line)}
+.sync-tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:10px}
+.sync-field{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px;align-items:center}
+.sync-in{flex:1 1 200px;min-width:0;padding:9px 11px;font:inherit;font-size:.94rem;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px}
+.sync-otp{flex:0 1 150px;letter-spacing:.22em;text-align:center;font-weight:600}
+.sync-msg{margin-top:8px;font-size:.86rem;min-height:1.25em;color:var(--s2)}
+.sync-msg.err{color:#b4432f}
+.sync-note{margin-top:8px;font-size:.8rem;color:var(--muted);line-height:1.5}
+@media print{
+  .sync-panel{display:none!important}
+}
+</style>
+</head>
+<body>
+<main>
+  <h1>《不再一样》第1单元 · 个人学习进度表</h1>
+  <p class="sub">Teams 跨设备同步版 · 用 Teams 邮箱登录后，所有勾选、笔记与金句背诵进度自动同步到云端（未登录也可离线使用）。</p>
+
+  <section class="panel sync-panel" id="syncPanel" aria-label="账号与跨设备同步">
+    <div class="sync-top">
+      <div class="sync-state">
+        <span class="sync-dot" id="syncDot" aria-hidden="true"></span>
+        <span id="syncLabel">未登录 · 进度仅保存在本机</span>
+      </div>
+      <div class="sync-actions">
+        <button class="btn" type="button" id="syncToggleBtn">登录同步</button>
+        <button class="btn-ghost" type="button" id="syncNowBtn" hidden>立即同步</button>
+        <button class="btn-ghost" type="button" id="syncOutBtn" hidden>退出</button>
+      </div>
+    </div>
+    <div class="sync-body" id="syncBody" hidden>
+      <div class="sync-tabs" role="group" aria-label="登录方式">
+        <button class="day" type="button" data-amode="otp" aria-pressed="true">邮箱验证码 / 链接</button>
+        <button class="day" type="button" data-amode="pwd" aria-pressed="false">邮箱密码（Teams 内推荐）</button>
+      </div>
+      <div id="authOtpPane">
+        <div class="sync-field">
+          <input class="sync-in" id="otpEmail" type="email" inputmode="email" autocomplete="email" placeholder="输入你的 Microsoft Teams 邮箱">
+          <button class="btn" type="button" id="otpSendBtn">发送验证邮件</button>
+        </div>
+        <div class="sync-field" id="otpVerifyRow" hidden>
+          <input class="sync-in sync-otp" id="otpCode" type="text" inputmode="numeric" autocomplete="one-time-code" maxlength="8" placeholder="6位验证码">
+          <button class="btn" type="button" id="otpVerifyBtn">验证并登录</button>
+        </div>
+        <p class="sync-note">若邮件里是 <b>6 位验证码</b>，直接填入即可在 Teams 内登录；若邮件里是<b>登录链接（Magic Link）</b>，请点击链接完成登录（或改用“邮箱密码”方式，直接在 Teams 客户端内登录）。</p>
+      </div>
+      <div id="authPwdPane" hidden>
+        <div class="sync-field">
+          <input class="sync-in" id="pwdEmail" type="email" inputmode="email" autocomplete="email" placeholder="输入你的 Microsoft Teams 邮箱">
+          <input class="sync-in" id="pwdPass" type="password" autocomplete="current-password" placeholder="密码（至少6位）">
+        </div>
+        <div class="sync-field">
+          <button class="btn" type="button" id="pwdSignInBtn">登录</button>
+          <button class="btn-ghost" type="button" id="pwdSignUpBtn">首次注册</button>
+        </div>
+        <p class="sync-note">适合在 Teams 桌面端/手机端标签页内直接登录，无需跳转外部浏览器。首次注册后按邮件提示确认即可在所有设备同步。</p>
+      </div>
+      <div class="sync-msg" id="syncMsg" role="status"></div>
+      <div class="sync-note">隐私说明：仅本人登录后可读写自己的进度与灵修笔记（数据库已启用行级安全策略）。你手动粘贴的其他译本经文仅保存在本机，不会上传。</div>
+    </div>
+  </section>
+
+  <div class="verse-box">
+    <span id="vtxt">“我是葡萄树，你们是枝子；常在我里面的，我也常在他里面，这人就多结果子；因为离了我，你们就不能作什么。”</span>
+    <cite id="vcite">—— 本单元金句：《约翰福音》15:5 · 和合本</cite>
+    <button type="button" class="v-close" id="vHide" style="margin-top:6px;padding-left:0">遮住经文，凭记忆背</button>
+  </div>
+
+    <section class="panel" id="verseMem" aria-label="金句背诵检查">
+    <h2><span>金句背诵检查 · 约15:5</span><span class="sub" id="vProg"></span></h2>
+    <p class="sub" id="vStreak"></p>
+    <div class="vtabs" id="vVers" role="group" aria-label="选择圣经译本"></div>
+    <div class="vtabs" id="vTabs" role="group" aria-label="背诵方式"></div>
+    <div id="vBody"></div>
+    <div id="vMsg" role="status" style="color:var(--s2);font-weight:500;min-height:1.4em;margin-top:8px;font-size:.9rem"></div>
+    <div style="margin-top:12px;padding-top:12px;border-top:1px dashed var(--line)">
+      <strong style="font-size:.95rem">背诵达标检查（5项）</strong>
+      <ul class="chk" id="vCheck"></ul>
+      <strong style="font-size:.95rem;display:block;margin-top:12px">5天背诵计划</strong>
+      <ol class="vplan" id="vPlan"></ol>
+    </div>
+  </section>
+
+  <div class="days" id="days" role="group" aria-label="选择学习阶段"></div>
+
+  <section class="panel" aria-label="今日学习自评">
+    <h2 id="myTitle">第1天 · 学习自评</h2>
+    <p class="sub" style="font-size:.85rem">点击右侧圆圈切换掌握程度（点1次：<b>◐ 部分明白</b>，点2次：<b>● 已经明白</b>）</p>
+    <div id="mine" style="margin-top:8px"></div>
+    <div class="key" aria-hidden="true"><span>○ 还没有</span><span>◐ 部分明白</span><span>● 已经明白</span></div>
+  </section>
+
+  <section class="panel" aria-label="灵修日记与问答笔记">
+    <h2 id="noteTitle">第1天 · 灵修日记与心得</h2>
+    <p class="sub" style="margin-bottom:8px;font-size:.88rem">记录当天对你最有意义的经文、回应神的祷告，或准备在小组聚会中提出讨论的问题：</p>
+    <textarea id="noteBox" placeholder="在这里写下你的灵修笔记或祷告回应（登录后自动云端同步）……"></textarea>
+  </section>
+
+  <section class="panel follow" id="follow" hidden>
+    <h2>待重温巩固的要点</h2>
+    <p class="sub">当前阶段以下要点尚未完全明白，建议温习课文或记入笔记在小组聚会时讨论：</p>
+    <ul id="followList"></ul>
+  </section>
+
+  <section class="panel" aria-label="全单元总进度">
+    <h2>
+      <span>第1单元总进度</span>
+      <span class="sub" id="totalFraction" style="font-size:.88rem"></span>
+    </h2>
+    <div class="team">
+      <strong id="teamPct">0%</strong>
+      <div class="bar" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="teamBar"><i style="width:0%"></i></div>
+    </div>
+    <div class="overview-grid" id="ovGrid"></div>
+    <div class="row" style="margin-top:16px;padding-top:14px;border-top:1px dashed var(--line);justify-content:space-between">
+      <div class="row">
+        <button class="btn" id="exportBtn" type="button">导出学习记录备份 (.txt)</button>
+        <button class="btn-ghost" id="copyBtn" type="button">复制备份文本</button>
+        <button class="btn-ghost" id="printBtn" type="button">打印 / 存为PDF</button>
+      </div>
+      <button class="btn-ghost" id="resetBtn" type="button" style="color:var(--warn)">重置本单元记录</button>
+    </div>
+    <div id="msg" role="status"></div>
+  </section>
+</main>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script>
+(function(){
+  // 5天个人研读 + 第6项每周小组聚会
+  var TABS = [
+    {id:1, label:"第1天"},
+    {id:2, label:"第2天"},
+    {id:3, label:"第3天"},
+    {id:4, label:"第4天"},
+    {id:5, label:"第5天"},
+    {id:6, label:"小组聚会"}
+  ];
+
+  // 第1天专属学习自检要点（含前置救赎确认、课文真理与个人回应）
+  var D1 = [
+    {g:"前置确认与理解课文"},
+    {t:"已确认与耶稣基督的救赎关系（先决条件）", r:"罗3:23；罗6:23；罗5:8；罗10:9-10；罗10:13", v:["罗3:23","罗6:23","罗5:8","罗10:9-10","罗10:13"]},
+    {t:"认识神是一种爱的关系，而不是一套方法", r:"约17:3；约10:10", v:["约17:3","约10:10"]},
+    {t:"耶稣是道路：他是向导，不是路线图", r:"约14:6", v:["约14:6"]},
+    {t:"《圣经》是查验经历与传统的最终权威", r:"第1天课文；约14:26；约7:17；林前2:14", v:["约14:26","约7:17","林前2:14"]},
+    {t:"完成亚伯兰蒙召经文圈画，明白神说了什么与没说什么", r:"学习活动6；创12:1-5", v:["创12:1-5"]},
+    {t:"学习的目标是与神相遇、生命改变，而不是赶完课程", r:"第1天课文；弗3:20", v:["弗3:20"]},
+    {g:"个人回应与背诵"},
+    {t:"在学习活动4中选了一个祷告，并能说出原因", r:"学习活动4"},
+    {t:"诚实回答是否愿意每天一步步跟从", r:"学习活动5、7"},
+    {t:"能背出本单元金句", r:"《约翰福音》15:5", v:["约15:5"]},
+    {t:"写下本周要踏出的一个顺服的步伐", r:"太6:33-34；腓2:13", v:["太6:33-34","腓2:13"]}
+  ];
+
+  // 内置中文和合本经文库（覆盖本单元及PDF涉及的所有经文）
+  var VERSES = {
+    "约15:5": {
+      title: "《约翰福音》15:5（和合本）",
+      text: "我是葡萄树，你们是枝子。常在我里面的，我也常在他里面，这人就多结果子；因为离了我，你们就不能作什么。"
+    },
+    "罗3:23": {
+      title: "《罗马书》3:23（和合本）",
+      text: "因为世人都犯了罪，亏缺了神的荣耀；"
+    },
+    "罗6:23": {
+      title: "《罗马书》6:23（和合本）",
+      text: "因为罪的工价乃是死；惟有神的恩赐，在我们的主基督耶稣里，乃是永生。"
+    },
+    "罗5:8": {
+      title: "《罗马书》5:8（和合本）",
+      text: "惟有基督在我们还作罪人的时候为我们死，神的爱就在此向我们显明了。"
+    },
+    "罗10:9-10": {
+      title: "《罗马书》10:9-10（和合本）",
+      text: "9 你若口里认耶稣为主，心里信神叫他从死里复活，就必得救。10 因为人心里相信，就可以称义；口里承认，就可以得救。"
+    },
+    "罗10:13": {
+      title: "《罗马书》10:13（和合本）",
+      text: "因为“凡求告主名的，就必得救”。"
+    },
+    "约17:3": {
+      title: "《约翰福音》17:3（和合本）",
+      text: "认识你独一的真神，并且认识你所差来的耶稣基督，这就是永生。"
+    },
+    "约10:10": {
+      title: "《约翰福音》10:10（和合本）",
+      text: "盗贼来，无非要偷窃，杀害，毁坏；我来了，是要叫羊（或作：人）得生命，并且得的更丰盛。"
+    },
+    "约14:6": {
+      title: "《约翰福音》14:6（和合本）",
+      text: "耶稣说：“我就是道路、真理、生命；若不借着我，没有人能到父那里去。”"
+    },
+    "约14:26": {
+      title: "《约翰福音》14:26（和合本）",
+      text: "但保惠师，就是父因我的名所要差来的圣灵，他要将一切的事指教你们，并且要叫你们想起我对你们所说的一切话。"
+    },
+    "约7:17": {
+      title: "《约翰福音》7:17（和合本）",
+      text: "人若立志遵着他的旨意行，就必晓得这教训或是出于神，或是我凭着自己说的。"
+    },
+    "林前2:14": {
+      title: "《哥林多前书》2:14（和合本）",
+      text: "然而，属血气的人不领会神圣灵的事，反倒以为愚拙，并且不能知道，因为这些事惟有属灵的人才能看透。"
+    },
+    "弗3:20": {
+      title: "《以弗所书》3:20（和合本）",
+      text: "神能照着运行在我们心里的大力充充足足地成就一切，超过我们所求所想的。"
+    },
+    "创12:1-5": {
+      title: "《创世记》12:1-5（和合本）",
+      text: "1 耶和华对亚伯兰说：“你要离开本地、本族、父家，往我所要指示你的地去。2 我必叫你成为大国。我必赐福给你，叫你的名为大；你也要叫别人得福。3 为你祝福的，我必赐福与他；那咒诅你的，我必咒诅他。地上的万族都要因你得福。” 4 亚伯兰就照着耶和华的吩咐去了；罗得也和他同去。亚伯兰出哈兰的时候年七十五岁。5 亚伯兰将他妻子撒莱和侄儿罗得，连他们在哈兰所积蓄的财物、所得的人口，都带往迦南地去。他们就到了迦南地。"
+    },
+    "太6:33-34": {
+      title: "《马太福音》6:33-34（和合本）",
+      text: "33 你们要先求他的国和他的义，这些东西都要加给你们了。34 所以，不要为明天忧虑，因为明天自有明天的忧虑；一天的难处一天当就够了。"
+    },
+    "腓2:13": {
+      title: "《腓立比书》2:13（和合本）",
+      text: "因为你们立志行事都是神在你们心里运行，为要成就他的美意。"
+    },
+    "太4:18-20": {
+      title: "《马太福音》4:18-20（和合本）",
+      text: "18 耶稣在加利利海边行走，看见弟兄二人，就是称彼得的西门和他兄弟安得烈，在海里撒网；他们本是打鱼的。19 耶稣对他们说：“来跟从我，我要叫你们得人如得鱼一样。”20 他们就立刻舍了网，跟从了他。"
+    },
+    "太4:21-22": {
+      title: "《马太福音》4:21-22（和合本）",
+      text: "21 从那里往前走，又看见弟兄二人，就是西庇太的儿子雅各和他兄弟约翰，同他们的父亲西庇太在船上补网，耶稣就招呼他们。22 他们立刻舍了船，别了父亲，跟从了耶稣。"
+    },
+    "太9:9": {
+      title: "《马太福音》9:9（和合本）",
+      text: "耶稣从那里往前走，看见一个人名叫马太，坐在税关上，就对他说：“你跟从我来。”他就起来跟从了耶稣。"
+    },
+    "徒9:1-20": {
+      title: "《使徒行传》9:1-20（和合本）",
+      text: "1 扫罗仍然向主的门徒口吐威吓凶杀的话，去见大祭司，2 求文书给大马士革的各会堂，若是找着信奉这道的人，无论男女，都准他捆绑带到耶路撒冷。3 扫罗行路，将近大马士革，忽然从天上发光，四面照着他，4 他就仆倒在地，听见有声音对他说：“扫罗！扫罗！你为什么逼迫我？”5 他说：“主啊，你是谁？”主说：“我就是你所逼迫的耶稣。6 起来！进城去，你当作的事，必有人告诉你。”7 同行的人站在那里，说不出话来，听见声音，却看不见人。8 扫罗从地上起来，睁开眼睛，竟不能看见什么，有人拉着他的手，领他进了大马士革。9 三日不能看见，也不吃也不喝。10 当下，在大马士革有一个门徒，名叫亚拿尼亚。主在异象中对他说：“亚拿尼亚。”他说：“主，我在这里。”11 主对他说：“起来！往直街去，在犹大的家里，访问一个大数人，名叫扫罗。他正在那里祷告，12 又看见了一个人，名叫亚拿尼亚，进来按手在他身上，叫他能再看见。”13 亚拿尼亚回答说：“主啊，我听见许多人说，这人怎样在耶路撒冷多多苦害你的圣徒。14 他在这里也有从祭司长得来的权柄捆绑一切求告你名的人。”15 主对亚拿尼亚说：“你只管去！他是我所拣选的器皿，要在外邦人和君王，并以色列人面前宣扬我的名。16 我也要指示他，为我的名必须受许多的苦难。”17 亚拿尼亚就去了，进入那家，把手按在扫罗身上，说：“兄弟扫罗，在你来的路上向你显现的主，就是耶稣，打发我来，叫你能看见，又被圣灵充满。”18 扫罗的眼睛上，好像有鳞立刻掉下来，他就能看见，于是起来受了洗；19 吃过饭就健壮了。扫罗和大马士革的门徒同住了几天，20 就在各会堂里宣讲耶稣，说他是神的儿子。"
+    },
+    "约5:17,19-20": {
+      title: "《约翰福音》5:17，19-20（和合本）",
+      text: "17 耶稣就对他们说：“我父作事直到如今，我也作事。”19 耶稣对他们说：“我实实在在的告诉你们，子凭着自己不能作什么，惟有看见父所作的，子才能作；父所作的事，子也照样作。20 因为父爱子，将自己所作的一切事指给他看，还要将比这更大的事指给他看，叫你们希奇。"
+    },
+    "腓2:5-8": {
+      title: "《腓立比书》2:5-8（和合本）",
+      text: "5 你们当以基督耶稣的心为心：6 他本有神的形像，不以自己与神同等为强夺的；7 反倒虚己，取了奴仆的形像，成为人的样式；8 既有人的样子，就自己卑微，存心顺服，以至于死，且死在十字架上。"
+    },
+    "太20:26-28": {
+      title: "《马太福音》20:26-28（和合本）",
+      text: "26 只是在你们中间，不可这样。谁愿为大，就必作你们的用人；27 谁愿为首，就必作你们的仆人。28 正如人子来，不是要受人的服事，乃是要服事人，并且要舍命，作多人的赎价。"
+    },
+    "约20:21": {
+      title: "《约翰福音》20:21（和合本）",
+      text: "耶稣又对他们说：“愿你们平安！父怎样差遣了我，我也照样差遣你们。”"
+    },
+    "耶18:1-6": {
+      title: "《耶利米书》18:1-6（和合本）",
+      text: "1 耶和华的话临到耶利米说：2 “你起来，下到窑匠的家里去，我在那里要使你听我的话。”3 我就下到窑匠的家里去，正遇他转轮作器皿。4 窑匠用泥作的器皿，在他手中作坏了，他又用这泥另作别的器皿；窑匠看怎样好，就怎样作。5 耶和华的话临到我说：6 “耶和华说：以色列家啊，我待你们，岂不能照这窑匠弄泥么？以色列家啊，泥在窑匠的手中怎样，你们在我的手中也怎样。”"
+    },
+    "约12:26": {
+      title: "《约翰福音》12:26（和合本）",
+      text: "若有人服事我，就当跟从我；我在那里，服事我的人也要在那里。若有人服事我，我父必尊重他。"
+    },
+    "摩3:7": {
+      title: "《阿摩司书》3:7（和合本）",
+      text: "主耶和华若不将奥秘指示他的仆人众先知，就一无所行。"
+    },
+    "出2:23-25": {
+      title: "《出埃及记》2:23-25（和合本）",
+      text: "23 过了多年，埃及王死了。以色列人因作苦工，叹息哀求，就有哀声达于神。24 神听见他们的哀声，就记念他与亚伯拉罕、以撒、雅各所立的约。25 神看顾以色列人，也知道他们的苦情。"
+    },
+    "出3:8,10": {
+      title: "《出埃及记》3:8，10（和合本）",
+      text: "8 我下来是要救他们脱离埃及人的手，领他们出了那地，到美好、宽阔、流奶与蜜之地，就是到迦南人、赫人、亚摩利人、比利洗人、希未人、耶布斯人的地方。10 故此，我要打发你去见法老，使你可以将我的百姓以色列人从埃及领出来。"
+    },
+    "出24:12,15-16,18": {
+      title: "《出埃及记》24:12，15-16，18（和合本）",
+      text: "12 耶和华对摩西说：“你上山到我这里来，住在这里，我要将石版并我所写的律法和诫命赐给你，使你可以教训百姓。”15 摩西上山，有云彩把山遮盖。16 耶和华的荣耀停于西乃山，云彩遮盖山六日，第七日耶和华从云中召摩西。18 摩西进入云中，上了山，在山上四十昼夜。"
+    },
+    "民12:6-8": {
+      title: "《民数记》12:6-8（和合本）",
+      text: "6 耶和华说：“你们听我的话：你们中间若有先知，我耶和华必在异象中向他显现，在梦中与他说话。7 我的仆人摩西不是这样，他在我全家尽忠。8 我与他嘴对嘴说话，乃是明说，不用谜语；并且他必见我的形像。你们毁谤我的仆人摩西，为何不惧怕呢？”"
+    },
+    "出3:2-8": {
+      title: "《出埃及记》3:2-8（和合本）",
+      text: "2 耶和华的使者从荆棘里火焰中向摩西显现。摩西观看，不料，荆棘被火烧着，却没有烧毁。3 摩西说：“我要过去看这大异象，这荆棘为何没有烧坏呢？”4 耶和华神见他过去要看，就从荆棘里呼叫说：“摩西！摩西！”他说：“我在这里。”5 神说：“不要近前来。当把你脚上的鞋脱下来，因为你所站之地是圣地。”6 又说：“我是你父亲的神，是亚伯拉罕的神，以撒的神，雅各的神。”摩西蒙上脸，因为怕看神。7 耶和华说：“我的百姓在埃及所受的困苦，我实在看见了；他们因受督工的辖制所发的哀声，我也听见了；我原知道他们的忧愁，8 我下来是要救他们脱离埃及人的手，领他们出了那地，到美好、宽阔、流奶与蜜之地，就是到迦南人、赫人、亚摩利人、比利洗人、希未人、耶布斯人的地方。”"
+    },
+    "出3:11,13；4:1,10,13": {
+      title: "《出埃及记》3:11，13；4:1，10，13（和合本）",
+      text: "3:11 摩西对神说：“我是什么人，竟能去见法老，将以色列人从埃及领出来呢？”3:13 摩西对神说：“我到以色列人那里，对他们说：‘你们祖宗的神打发我到你们这里来。’他们若问我说：‘他叫什么名字？’我要对他们说什么呢？”4:1 摩西回答说：“他们必不信我，也不听我的话，必说：‘耶和华并没有向你显现。’”4:10 摩西对耶和华说：“主啊，我素日不是能言的人，就是从你对仆人说话以后，也是这样；我本是拙口笨舌的。”4:13 摩西说：“主啊，你愿意打发谁，就打发谁去吧！”"
+    },
+    "来11:24-29": {
+      title: "《希伯来书》11:24-29（和合本）",
+      text: "24 摩西因着信，长大了就不肯称为法老女儿之子，25 宁可和神的百姓同受苦害，也不愿暂时享受罪中之乐。26 他看为基督受的凌辱，比埃及的财物更宝贵，因他想望日后的赏赐。27 他因着信，就离开埃及，不怕王怒；因为他恒心忍耐，如同看见那不能看见的主。28 他因着信，就守逾越节，行洒血的礼，免得那灭长子的临近以色列人。29 他们因着信，过红海如行干地；埃及人试着要过去，就被吞灭了。"
+    },
+    "出4:19-20": {
+      title: "《出埃及记》4:19-20（和合本）",
+      text: "19 耶和华在米甸对摩西说：“你要回埃及去，因为寻索你命的人都死了。”20 摩西就带着妻子和两个儿子，叫他们骑上驴，回埃及地去；摩西手里拿着神的杖。"
+    },
+    "雅5:17-18": {
+      title: "《雅各书》5:17-18（和合本）",
+      text: "17 以利亚与我们是一样性情的人，他恳切祷告，求不要下雨，雨就三年零六个月不下在地上。18 他又祷告，天就降下雨来，地也生出土产。"
+    },
+    "徒4:13": {
+      title: "《使徒行传》4:13（和合本）",
+      text: "他们见彼得、约翰的胆量，又看出他们原是没有学问的小民，就希奇，认明他们是跟过耶稣的。"
+    },
+    "路7:28": {
+      title: "《路加福音》7:28（和合本）",
+      text: "我告诉你们，凡妇人所生的，没有一个大过约翰的；然而神国里最小的比他还大。"
+    },
+    "林前1:26-31": {
+      title: "《哥林多前书》1:26-31（和合本）",
+      text: "26 弟兄们哪，可见你们蒙召的，按着肉体有智慧的不多，有能力的不多，有尊贵的也不多。27 神却拣选了世上愚拙的，叫有智慧的羞愧；又拣选了世上软弱的，叫那强壮的羞愧；28 神也拣选了世上卑贱的，被人厌恶的，以及那无有的，为要废掉那有的，29 使一切有血气的，在神面前一个也不能自夸。30 但你们得在基督耶稣里是本乎神，神又使他成为我们的智慧、公义、圣洁、救赎。31 如经上所记：“夸口的，当指着主夸口。”"
+    }
+  };
+
+  // 第2天：耶稣是你的典范
+  var D2 = [
+    {g:"理解课文"},
+    {t:"用《圣经》解释自己的经历：每个经历都要受《圣经》检视（是非题：第1题错，第2、3、4题对）", r:"第2天课文；学习活动（是非题）"},
+    {t:"不凭单一事例下结论，要留意神在整本《圣经》中如何作工", r:"第2天课文"},
+    {t:"《圣经》是信仰与生活的指南，不用属世的方法取代", r:"第2天课文"},
+    {t:"神呼召人往往只给很少的细节：能写出四处经文中被召者的名字", r:"学习活动；太4:18-20；太4:21-22；太9:9；徒9:1-20", v:["太4:18-20","太4:21-22","太9:9","徒9:1-20"]},
+    {t:"正确的问题是“神的旨意是什么？”，而不是“神对我一生的旨意是什么？”", r:"第2天课文"},
+    {t:"明白耶稣的榜样：子看见父所作的才作，因为父爱子并把一切指示他", r:"学习活动；约5:17，19-20", v:["约5:17,19-20"]},
+    {t:"能说出：留意神在何处作事，然后加入与神同工的行列", r:"第2天课文"},
+    {g:"个人回应"},
+    {t:"把封底内页“经历神的七项实况”第一句的“你”改为“我”，写下来", r:"学习活动（封底内页）"},
+    {t:"写下今天对我最有意义的字句或经文", r:"天天温习功课 第1问"},
+    {t:"把该字句或经文改写成回应神的祈祷", r:"天天温习功课 第2问"},
+    {t:"写下神期望我做什么来回应今天所学的", r:"天天温习功课 第3问"}
+  ];
+
+  // 第3天：学习作神的仆人
+  var D3 = [
+    {g:"理解课文"},
+    {t:"明白耶稣取了仆人的样式，并差遣我们：我愿意作神的仆人", r:"腓2:5-8；太20:26-28；约20:21", v:["腓2:5-8","太20:26-28","约20:21"]},
+    {t:"能用自己的话写出“仆人”的定义，并分辨世人的仆人观与《圣经》的仆人观", r:"学习活动（仆人是什么）"},
+    {t:"明白窑匠与泥土的比喻：愿意被主塑造，并留在主的手中被他掌管", r:"耶18:1-6", v:["耶18:1-6"]},
+    {t:"能说出仆人的两个条件，并明白离了神我们不能作什么", r:"学习活动；约5:19；约15:5", v:["约5:17,19-20","约15:5"]},
+    {t:"读以利亚的事例，回答8个问题，明白是神作工、以利亚单单服从", r:"学习活动；王上18:16-39（请翻开《圣经》阅读）"},
+    {t:"思考反省时间的三个问题（神亲自作工与自己独自作工、没有神就不可能完成的事、灰心的原因）", r:"反省时间"},
+    {t:"明白“不要随便找事情做”：先与神建立爱的关系，再为他作工", r:"第3天课文"},
+    {t:"明白主人在哪里，仆人就当在哪里；主人作什么，就是我当作的", r:"约12:26", v:["约12:26"]},
+    {g:"个人回应"},
+    {t:"把封底内页“经历神的七项实况”第七句的“你”改为“我”，写下来", r:"学习活动（封底内页）"},
+    {t:"大声读出本单元金句，并写在另一张纸上", r:"约15:5", v:["约15:5"]},
+    {t:"写下今天对我最有意义的字句或经文", r:"天天温习功课 第1问"},
+    {t:"把该字句或经文改写成回应神的祈祷", r:"天天温习功课 第2问"},
+    {t:"写下神期望我做什么来回应今天所学的", r:"天天温习功课 第3问"}
+  ];
+
+  // 第4天：神借着他的众仆人行事（上）
+  var D4 = [
+    {g:"理解课文"},
+    {t:"明白神要作事时会向自己的子民启示，并要借着他们作成；不能说要跟从神，却不愿改变自己", r:"第4天课文；摩3:7", v:["摩3:7"]},
+    {t:"能说出神所使用的圣经人物的三个共通点（知道是神在说话；知道神说了什么；知道当作何事来回应）", r:"第4天课文"},
+    {t:"能借着关键词，扼要说出“经历神的七项实况”", r:"学习活动 A–D；封底内页示意图"},
+    {t:"读了出埃及记第2–4章作背景，认识摩西的蒙召", r:"出2–4章（请翻开《圣经》阅读）"},
+    {t:"摩西的例子（第1项实况）：神在摩西身处的环境中作工", r:"出2:23-25", v:["出2:23-25"]},
+    {t:"摩西的例子（第2项实况）：神寻求与摩西建立持续的、个人的爱的关系", r:"民12:6-8；出33:7–34:10（请翻开《圣经》阅读）", v:["民12:6-8"]},
+    {t:"摩西的例子（第3项实况）：神邀请摩西加入与他同工的行列", r:"出3:8，10；出24:12，15-16，18", v:["出3:8,10","出24:12,15-16,18"]},
+    {t:"完成三个问题：神已为以色列人做什么、神寻求个人关系的事实、神要摩西如何同工", r:"学习活动"},
+    {t:"明白重点：神的计划是拯救以色列人，摩西是神所用的那一个人", r:"第4天课文"},
+    {g:"个人回应"},
+    {t:"圈出并写下帮助我记住七项实况的单字和片语", r:"学习活动 A、B"},
+    {t:"把读不明白的地方写成问题，带到小组聚会讨论", r:"学习活动 C"},
+    {t:"在另一张纸上凭记忆写下每一项实况（掌握重点即可）", r:"学习活动 E"},
+    {t:"写下今天对我最有意义的字句或经文", r:"天天温习功课 第1问"},
+    {t:"把该字句或经文改写成回应神的祈祷", r:"天天温习功课 第2问"},
+    {t:"写下神期望我做什么来回应今天所学的", r:"天天温习功课 第3问"}
+  ];
+
+  // 第5天：神借着他的众仆人行事（下）
+  var D5 = [
+    {g:"理解课文"},
+    {t:"第4项实况：神向人说话，为要启示他自己、他的计划和他作事的方式（摩西的例子）", r:"出3:2-8；民12:6-8", v:["出3:2-8","民12:6-8"]},
+    {t:"第5项实况：神邀请摩西同工，使他面临信仰的危机，要胜过挣扎需要信心和行动", r:"出3:11，13；4:1，10，13", v:["出3:11,13；4:1,10,13"]},
+    {t:"第6项实况：摩西必须在生活中作出重大的调整，才能参与神的工作", r:"来11:24-29；出4:19-20", v:["来11:24-29","出4:19-20"]},
+    {t:"第7项实况：摩西凭着服从的经历而认识神，神也借着摩西作成他的工", r:"出14:15-17，21-23，26-27，29-31；出6:1-8（请翻开《圣经》阅读）"},
+    {t:"完成五个问题（4、5a、5b、6、7），再对照课文里的答案", r:"学习活动"},
+    {t:"能说出：神向人启示他将做何事，这启示便成为一个邀请，邀请人与他同工", r:"第5天课文"},
+    {t:"明白以利亚与我们是一样性情的人，他祷告，神就回应", r:"雅5:17-18", v:["雅5:17-18"]},
+    {t:"明白彼得与约翰：没有学问的小民，因为跟过耶稣而有胆量，神回应他们的祷告", r:"徒4:13", v:["徒4:13"]},
+    {t:"明白慕迪的例子：一个平凡的人完全奉献给神，神就借着他做不平凡的事", r:"第5天课文"},
+    {t:"回答：神是否可以借着我的生命，以不平凡的方式做工？明白神只要我做自己", r:"学习活动2"},
+    {t:"明白神的标准不同于人的标准，不用世界的标准评估信仰的一生", r:"路7:28；林前1:26-31", v:["路7:28","林前1:26-31"]},
+    {t:"能说出本课摘要的五点（第4、5天合并）", r:"本课摘要"},
+    {g:"个人回应"},
+    {t:"能用自己的话说出第4至7项实况", r:"第5天课文；封底内页示意图"},
+    {t:"温习本单元金句，预备在本周小组聚会中背诵给另一位组员听", r:"学习活动3；约15:5", v:["约15:5"]},
+    {t:"用几分钟为小组祷告，让神全然凭己意塑造、引导小组中的每个人", r:"学习活动4"},
+    {t:"写下今天对我最有意义的字句或经文", r:"天天温习功课 第1问"},
+    {t:"把该字句或经文改写成回应神的祈祷", r:"天天温习功课 第2问"},
+    {t:"写下神期望我做什么来回应今天所学的", r:"天天温习功课 第3问"}
+  ];
+
+  // 通用温习功课自检要点（备用）
+  var GEN = [
+    {t:"完成了今天所有的学习活动（没有跳过）", r:"每日功课"},
+    {t:"写下今天对我最有意义的字句或经文", r:"天天温习功课 第1问"},
+    {t:"把该字句或经文改写成回应神的祈祷", r:"天天温习功课 第2问"},
+    {t:"写下神期望我做什么来回应今天所学的", r:"天天温习功课 第3问"}
+  ];
+
+  // 第6项：每周小组聚会自检
+  var GROUP = [
+    {t:"已出席本周的小组聚会（约6–10人）", r:"单元学习要求"},
+    {t:"在小组中分享了过去一周的体验、见证或疑问", r:"小组聚会目标"},
+    {t:"与组员彼此鼓励并一同同心祷告", r:"小组聚会目标"}
+  ];
+
+  var SYM=["○","◐","●"], LBL=["还没有","部分明白","已经明白"];
+  var STORAGE_KEY = "eg_unit1_solo_v1";
+  var day = 1;
+  var openVerse = {}; // 记录当前展开的经文，格式：{ "day-itemIdx": "罗3:23" }
+  var state = { d:{}, notes:{}, verse:{} };
+
+  function raw(d){
+    if(d===1) return D1;
+    if(d===2) return D2;
+    if(d===3) return D3;
+    if(d===4) return D4;
+    if(d===5) return D5;
+    if(d===6) return GROUP;
+    return GEN;
+  }
+  function items(d){ return raw(d).filter(function(x){return !x.g}); }
+  function esc(s){ var e=document.createElement("div"); e.textContent=s; return e.innerHTML; }
+  function $(i){ return document.getElementById(i); }
+  function say(t){ $("msg").textContent=t; }
+
+  function loadState(){
+    try{
+      var s = localStorage.getItem(STORAGE_KEY);
+      if(s){
+        var parsed = JSON.parse(s);
+        if(parsed && parsed.d) state.d = parsed.d;
+        if(parsed && parsed.notes) state.notes = parsed.notes;
+        if(parsed && parsed.verse) state.verse = parsed.verse;
+      }
+    }catch(e){}
+  }
+  var onLocalSave = null;
+  function saveState(opts){
+    try{ localStorage.setItem(STORAGE_KEY, JSON.stringify(state)); }catch(e){}
+    if(onLocalSave && !(opts && opts.skipSync)) onLocalSave(opts || {});
+  }
+
+  function pct(d){
+    var a = state.d[d] || [];
+    var n = items(d).length, t = 0;
+    for(var i=0; i<n; i++) t += (a[i]||0);
+    return Math.round(t/(n*2)*100);
+  }
+
+  function renderDays(){
+    var h = "";
+    TABS.forEach(function(tb){
+      var p = pct(tb.id);
+      var badge = p === 100 ? '<span class="tag-done">✓</span>' : '';
+      h += '<button class="day" type="button" data-day="'+tb.id+'" aria-pressed="'+(tb.id===day)+'">'+tb.label+badge+'</button>';
+    });
+    $("days").innerHTML = h;
+  }
+
+  function renderMine(){
+    var tb = TABS.find(function(x){return x.id===day;});
+    var lbl = tb ? tb.label : "";
+    $("myTitle").textContent = lbl + " · 学习自评";
+    $("noteTitle").textContent = lbl + " · 灵修日记与心得";
+    
+    var a = (state.d[day] || []), h = "", k = 0, weak = [];
+    raw(day).forEach(function(it){
+      if(it.g){
+        h += '<p style="margin:12px 0 2px;color:var(--accent);font-weight:600;font-size:.92rem">'+it.g+'</p>';
+        return;
+      }
+      var v = a[k] || 0;
+      if(v < 2) weak.push({t:it.t, v:v});
+      var rowKey = day + "-" + k;
+      var activeRef = openVerse[rowKey] || "";
+
+      // 渲染参考来源与可点击经文标签
+      var refHtml = '<div class="ref">';
+      if(it.v && it.v.length){
+        var prefix = it.r.split("；")[0];
+        if(prefix && !VERSES[prefix] && prefix !== "《约翰福音》15:5"){
+          refHtml += '<span>'+esc(prefix)+'</span>';
+        }
+        it.v.forEach(function(vKey){
+          var isOpen = (activeRef === vKey);
+          refHtml += '<button type="button" class="v-pill" data-row="'+rowKey+'" data-vkey="'+esc(vKey)+'" aria-expanded="'+isOpen+'">📖 '+esc(vKey)+'</button>';
+        });
+      } else {
+        refHtml += '<span>'+esc(it.r)+'</span>';
+      }
+      refHtml += '</div>';
+
+      // 如果当前行有展开的经文，渲染经文卡片
+      var drawerHtml = "";
+      if(activeRef && VERSES[activeRef]){
+        var vData = VERSES[activeRef];
+        drawerHtml = '<div class="v-drawer">'
+          + '<div class="v-drawer-hd"><span>'+esc(vData.title)+'</span><button type="button" class="v-close" data-close="'+rowKey+'">收起经文 ✕</button></div>'
+          + '<div>'+esc(vData.text)+'</div>'
+          + '</div>';
+      }
+
+      h += '<div class="item">'
+        + '<div class="item-main"><div>'+it.t+refHtml+'</div><button class="cell" type="button" data-k="'+k+'" data-v="'+v+'" aria-label="'+LBL[v]+'：'+esc(it.t)+'">'+SYM[v]+'</button></div>'
+        + drawerHtml
+        + '</div>';
+      k++;
+    });
+    $("mine").innerHTML = h;
+
+    var nb = $("noteBox");
+    if(document.activeElement !== nb){
+      nb.value = state.notes[day] || "";
+    }
+
+    var started = a.some(function(v){return v > 0;});
+    $("follow").hidden = !(started && weak.length > 0);
+    $("followList").innerHTML = weak.map(function(w){
+      return "<li>"+w.t+"（当前："+LBL[w.v]+"）</li>";
+    }).join("");
+  }
+
+  function renderOverview(){
+    var totalScore = 0, totalMax = 0, gridHtml = "";
+    TABS.forEach(function(tb){
+      var a = state.d[tb.id] || [];
+      var n = items(tb.id).length;
+      var s = 0;
+      for(var i=0; i<n; i++) s += (a[i]||0);
+      totalScore += s;
+      totalMax += n * 2;
+      var p = Math.round(s/(n*2)*100);
+      gridHtml += '<div class="ov-card'+(tb.id===day?' active':'')+'" data-day="'+tb.id+'">'
+        + '<div class="ov-lbl">'+tb.label+'</div>'
+        + '<div class="ov-val">'+p+'%</div>'
+        + '<div class="mini"><i style="width:'+p+'%"></i></div>'
+        + '</div>';
+    });
+    $("ovGrid").innerHTML = gridHtml;
+
+    var totalPct = totalMax ? Math.round(totalScore / totalMax * 100) : 0;
+    $("teamPct").textContent = totalPct + "%";
+    $("totalFraction").textContent = "总得分 " + totalScore + " / " + totalMax;
+    var b = $("teamBar");
+    b.setAttribute("aria-valuenow", totalPct);
+    b.firstChild.style.width = totalPct + "%";
+  }
+
+  function render(){
+    renderDays();
+    renderMine();
+    renderOverview();
+  }
+
+  $("days").addEventListener("click", function(e){
+    var b = e.target.closest(".day");
+    if(b){ day = +b.dataset.day; render(); }
+  });
+
+  $("ovGrid").addEventListener("click", function(e){
+    var c = e.target.closest(".ov-card");
+    if(c){ day = +c.dataset.day; render(); }
+  });
+
+  $("mine").addEventListener("click", function(e){
+    var pill = e.target.closest(".v-pill");
+    if(pill){
+      var rk = pill.dataset.row, vk = pill.dataset.vkey;
+      openVerse[rk] = (openVerse[rk] === vk) ? "" : vk;
+      var y1 = window.scrollY;
+      renderMine();
+      window.scrollTo(0, y1);
+      return;
+    }
+    var closeBtn = e.target.closest(".v-close");
+    if(closeBtn){
+      delete openVerse[closeBtn.dataset.close];
+      var y2 = window.scrollY;
+      renderMine();
+      window.scrollTo(0, y2);
+      return;
+    }
+    var c = e.target.closest(".cell");
+    if(!c) return;
+    var k = +c.dataset.k, a = (state.d[day] || []).slice();
+    for(var i=0; i<items(day).length; i++) a[i] = a[i] || 0;
+    a[k] = (a[k] + 1) % 3;
+    state.d[day] = a;
+    saveState();
+    var y = window.scrollY;
+    render();
+    window.scrollTo(0, y);
+  });
+
+  $("noteBox").addEventListener("input", function(){
+    state.notes[day] = $("noteBox").value;
+    saveState({debounce: 900});
+  });
+
+  function buildExportText(){
+    var lines = ["《不再一样》第1单元 个人学习进度与灵修笔记", "导出时间：" + new Date().toLocaleString(), "========================================"];
+    TABS.forEach(function(tb){
+      lines.push("\n【" + tb.label + "】掌握度：" + pct(tb.id) + "%");
+      var a = state.d[tb.id] || [];
+      items(tb.id).forEach(function(it, idx){
+        var v = a[idx] || 0;
+        lines.push("  " + SYM[v] + " " + it.t + " (" + LBL[v] + ")");
+      });
+      if(state.notes[tb.id] && state.notes[tb.id].trim()){
+        lines.push("  [灵修笔记]：\n  " + state.notes[tb.id].trim().replace(/\n/g, "\n  "));
+      }
+    });
+    verseExport(lines);
+    return lines.join("\n");
+  }
+
+  $("exportBtn").addEventListener("click", function(){
+    var txt = buildExportText();
+    try{
+      var blob = new Blob([txt], {type: "text/plain;charset=utf-8"});
+      var url = URL.createObjectURL(blob);
+      var a = document.createElement("a");
+      a.href = url;
+      a.download = "不再一样-第1单元学习记录.txt";
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+      URL.revokeObjectURL(url);
+      say("✅ 已触发文本备份下载（如 Teams 内未弹出下载，请点“复制备份文本”）。");
+    }catch(e){
+      say("当前环境不支持文件下载，请点击“复制备份文本”。");
+    }
+  });
+
+  $("copyBtn").addEventListener("click", function(){
+    var txt = buildExportText();
+    function fallback(){
+      var ta = document.createElement("textarea");
+      ta.value = txt;
+      ta.style.position = "fixed";
+      ta.style.opacity = "0";
+      document.body.appendChild(ta);
+      ta.focus();
+      ta.select();
+      var ok = false;
+      try{ ok = document.execCommand("copy"); }catch(e){}
+      document.body.removeChild(ta);
+      say(ok ? "✅ 已复制备份文本到剪贴板！" : "复制失败，请使用导出文件或打印/存为PDF。");
+    }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(txt).then(function(){
+        say("✅ 已复制备份文本到剪贴板！");
+      }, fallback);
+    } else {
+      fallback();
+    }
+  });
+
+  $("printBtn").addEventListener("click", function(){
+    window.print();
+  });
+
+  var resetConfirm = false;
+  $("resetBtn").addEventListener("click", function(){
+    if(!resetConfirm){
+      resetConfirm = true;
+      $("resetBtn").textContent = "确定清空所有进度？再点一次确认";
+      setTimeout(function(){
+        resetConfirm = false;
+        $("resetBtn").textContent = "重置本单元记录";
+      }, 4000);
+      return;
+    }
+    var localTexts = (state.verse && state.verse.texts) ? state.verse.texts : {};
+    state = { d:{}, notes:{}, verse:{ texts: localTexts } };
+    saveState({force: true, immediate: true});
+    resetConfirm = false;
+    $("resetBtn").textContent = "重置本单元记录";
+    render();
+    renderVerse();
+    say("已清空本单元记录（登录后会同步清空云端）。");
+  });
+
+  // ===== 金句背诵检查（约15:5）· 多译本 =====
+  var VERS = {
+    cuv:{name:"和合本", lang:"zh", builtin:true},
+    cnv:{name:"新译本", lang:"zh"},
+    nasb:{name:"NASB", lang:"en"}
+  };
+  var TOK = [["我是"],["葡萄树",1],["，"],["你们是"],["枝子",1],["。"],["常在",2],["我里面的"],["，"],["我也"],["常在",2],["他里面",2],["，"],["这人就"],["多结果子",1],["；"],["因为"],["离了我",2],["，"],["你们就"],["不能",2],["作什么",1],["。"]];
+  var PLAN = ["分句读诵3遍，做句子排序","做词组排序，开始填空第1关","做填空第2、3关","默写，争取全对","隔天再默写一次，确认记牢"];
+  var vmode = "read", vlevel = 1, vsel = "cuv", vedit = false, sortLv = 1, srt = null, picMode = "study";
+
+  function fmt(d){ return d.getFullYear()+"-"+("0"+(d.getMonth()+1)).slice(-2)+"-"+("0"+d.getDate()).slice(-2); }
+  function today(){ return fmt(new Date()); }
+  function V(){
+    if(!state.verse) state.verse = {};
+    var v = state.verse;
+    v.days = v.days || {}; v.texts = v.texts || {};
+    if(!v.vs){
+      v.vs = {};
+      if(v.reads || v.cloze || v.passes || v.attempts || v.refOk){
+        v.vs.cuv = {reads:v.reads||{}, cloze:v.cloze||{}, passes:v.passes||{}, attempts:v.attempts||[], refOk:!!v.refOk};
+        delete v.reads; delete v.cloze; delete v.passes; delete v.attempts; delete v.refOk;
+      }
+    }
+    return v;
+  }
+  function VV(k){
+    var v = V(), key = k || vsel, b = v.vs[key] = v.vs[key] || {};
+    b.reads = b.reads || {}; b.cloze = b.cloze || {}; b.passes = b.passes || {}; b.attempts = b.attempts || []; b.sort = b.sort || {};
+    return b;
+  }
+  function vtext(k){ return k === "cuv" ? VERSES["约15:5"].text : (V().texts[k] || ""); }
+  function touch(){ V().days[today()] = 1; saveState(); }
+  function norm(s){ return s.toLowerCase().replace(/[^\p{L}\p{N}]/gu, ""); }
+  function isPun(s){ return !/[\p{L}\p{N}]/u.test(s); }
+  function phrases(t){ return t.match(/[^，。；：、,.;:!?！？]+[，。；：、,.;:!?！？]*/g) || [t]; }
+  function tokens(k){
+    if(k === "cuv") return TOK;
+    var t = vtext(k), out = [], c = 0, i;
+    if(VERS[k].lang === "en"){
+      (t.match(/[A-Za-z'’\-]+|[^A-Za-z'’\-]+/g) || []).forEach(function(p){
+        if(/[A-Za-z]/.test(p)){ out.push([p, p.length < 3 ? undefined : (c%4===3 ? 1 : (c%2===1 ? 2 : undefined))]); c++; }
+        else out.push([p]);
+      });
+    } else {
+      (t.match(/[\u3400-\u9fff]+|[^\u3400-\u9fff]+/g) || []).forEach(function(p){
+        if(/[\u3400-\u9fff]/.test(p)){ for(i=0; i<p.length; i+=2){ out.push([p.substr(i,2), c%4===3 ? 1 : (c%2===1 ? 2 : undefined)]); c++; } }
+        else out.push([p]);
+      });
+    }
+    return out;
+  }
+  function mastery(k){
+    var v = VV(k);
+    return [
+      {t:"大声读诵3遍", ok:Object.keys(v.reads).some(function(d){return v.reads[d] >= 3;})},
+      {t:"排序（句子、词组）全对", ok:!!(v.sort[1] && v.sort[2])},
+      {t:"填空三关全部通过", ok:!!(v.cloze[1] && v.cloze[2] && v.cloze[3])},
+      {t:"默写全对", ok:Object.keys(v.passes).length >= 1},
+      {t:"隔天再次默写全对", ok:Object.keys(v.passes).length >= 2}
+    ];
+  }
+  function streak(){
+    var v = V(), n = 0, d = new Date();
+    if(!v.days[fmt(d)]) d.setDate(d.getDate()-1);
+    while(v.days[fmt(d)]){ n++; d.setDate(d.getDate()-1); }
+    return n;
+  }
+  function vsay(t){ $("vMsg").textContent = t; }
+  function syncItem(){
+    var n = mastery("cuv").filter(function(x){return x.ok;}).length;
+    var k = items(1).findIndex(function(x){return x.t === "能背出本单元金句";});
+    if(k < 0) return;
+    var a = (state.d[1] || []).slice();
+    for(var i=0; i<items(1).length; i++) a[i] = a[i] || 0;
+    var want = n >= 5 ? 2 : (n >= 2 ? 1 : 0);
+    if(want > a[k]){
+      a[k] = want; state.d[1] = a; saveState(); render();
+      vsay("已根据和合本背诵检查更新第1天“能背出本单元金句”：" + LBL[want] + "。");
+    }
+  }
+  function updateBox(){
+    var t = vtext(vsel), el = $("vtxt");
+    el.textContent = t ? ("“" + t + "”") : "还没有添加这个版本的经文，请在下方“金句背诵检查”里粘贴。";
+    el.lang = VERS[vsel].lang === "en" ? "en" : "zh-CN";
+    $("vcite").textContent = "—— 本单元金句：《约翰福音》15:5 · " + VERS[vsel].name;
+  }
+  function renderVMeta(){
+    var m = mastery(vsel), n = m.filter(function(x){return x.ok;}).length, s = streak();
+    $("vProg").textContent = VERS[vsel].name + " " + n + " / 5";
+    $("vCheck").innerHTML = m.map(function(x){ return '<li class="'+(x.ok?'done':'')+'">'+(x.ok?'✓ ':'○ ')+x.t+'</li>'; }).join("");
+    $("vStreak").textContent = s ? ("已连续练习 "+s+" 天") : "今天还没有练习，从读诵开始吧。";
+    $("vPlan").innerHTML = PLAN.map(function(p,i){ return '<li'+(day===i+1?' aria-current="step"':'')+'>第'+(i+1)+'天：'+p+'</li>'; }).join("");
+    syncItem();
+  }
+  function attemptsHtml(){
+    var at = VV().attempts.slice(-5).reverse();
+    if(!at.length) return "";
+    return '<p class="sub" style="margin-top:10px">最近默写：' + at.map(function(x){return x.d.slice(5)+" "+x.acc+"%";}).join("；") + '</p>';
+  }
+  function pasteForm(){
+    var en = VERS[vsel].lang === "en";
+    return '<p class="sub">'+VERS[vsel].name+'受版权保护，这里不内置经文。请从你自己的圣经App、纸本或已获授权的网站复制约翰福音15:5，粘贴到下面。经文只保存在你这个浏览器里，不会上传。</p>'
+      + '<textarea id="vPaste" class="vin" lang="'+(en?"en":"zh-CN")+'" style="min-height:96px;margin-top:8px" aria-label="粘贴'+VERS[vsel].name+'经文">'+esc(V().texts[vsel] || "")+'</textarea>'
+      + '<div class="row" style="margin-top:8px"><button class="btn" type="button" data-act="saveText">保存经文</button>'
+      + (vedit ? '<button class="btn-ghost" type="button" data-act="cancelEdit">取消</button>' : '') + '</div>';
+  }
+  function pieces(lv, t){
+    var en = VERS[vsel].lang === "en", ph = phrases(t).map(function(x){return x.trim();}).filter(Boolean), out = [];
+    if(lv === 1) return ph;
+    ph.forEach(function(p){
+      var parts = [], i;
+      if(en){ var w = p.match(/\S+/g) || [p]; for(i=0; i<w.length; i+=3) parts.push(w.slice(i,i+3).join(" ")); }
+      else { for(i=0; i<p.length; i+=4) parts.push(p.substr(i,4)); }
+      if(parts.length > 1 && norm(parts[parts.length-1]).length < 2){ var l = parts.pop(); parts[parts.length-1] += (en ? " " : "") + l; }
+      out = out.concat(parts);
+    });
+    return out;
+  }
+  function newSort(){
+    var correct = pieces(sortLv, vtext(vsel)), pool = correct.map(function(s,i){return {id:i, t:s};}), tries = 0, i, j, x;
+    do {
+      for(i=pool.length-1; i>0; i--){ j = Math.floor(Math.random()*(i+1)); x = pool[i]; pool[i] = pool[j]; pool[j] = x; }
+      tries++;
+    } while(tries < 20 && pool.map(function(q){return q.t;}).join("|") === correct.join("|"));
+    return {correct:correct, pool:pool, ans:[], bad:{}};
+  }
+  function renderVBody(){
+    var h = "", v = VV(), t = vtext(vsel), en = VERS[vsel].lang === "en";
+    if(!t || vedit){ $("vBody").innerHTML = pasteForm(); return; }
+    if(vmode === "pic"){
+      h += '<div class="row" role="group" aria-label="图画模式"><button class="day" type="button" data-pm="study" aria-pressed="'+(picMode==="study")+'">看图学习</button><button class="day" type="button" data-pm="recall" aria-pressed="'+(picMode==="recall")+'">看图回忆</button></div>';
+      h += '<p class="sub" style="margin-top:6px">'+(picMode==="study" ? "先看图，把七句话和画面连起来。点图上的树干、枝子、葡萄等，会亮起来。" : "文字已遮住。看着图画，想一想每个部分是哪一句，再点标签或图画核对。")+(vsel!=="cuv" ? "（图画按和合本的七句分句。）" : "")+'</p>';
+      h += picSvg();
+      if(picMode === "recall") h += '<div class="row" style="margin-top:8px"><button class="btn-ghost" type="button" data-act="picAll">显示全部文字</button><button class="btn" type="button" data-act="picDone">我都想起来了</button></div>';
+    } else if(vmode === "read"){
+      h += '<p class="sub">先一句一句读，再连起来读。每完整读完一遍，点一下按钮。</p>';
+      phrases(t).forEach(function(p){ h += '<div class="phr"'+(en?' lang="en"':'')+'>'+esc(p)+'</div>'; });
+      h += '<div class="row" style="margin-top:10px"><button class="btn" type="button" data-act="read">我大声读了一遍</button><span id="vReadN" class="sub">今天已读 '+(v.reads[today()]||0)+' / 3 遍</span></div>';
+    } else if(vmode === "cloze"){
+      h += '<div class="row" role="group" aria-label="填空难度">';
+      [1,2,3].forEach(function(l){ h += '<button class="day" type="button" data-lv="'+l+'" aria-pressed="'+(vlevel===l)+'">第'+l+'关'+(v.cloze[l]?' ✓':'')+'</button>'; });
+      h += '</div><p class="sub" style="margin-top:6px">'+["少量空格：补全关键词。","更多空格：连常用词也要记。","全部空格：只有首字提示，凭记忆写出。"][vlevel-1]+'</p><div class="czline"'+(en?' lang="en"':'')+'>';
+      tokens(vsel).forEach(function(tk){
+        var s = tk[0];
+        if(!isPun(s) && vlevel >= (tk[1] || 3)) h += '<input class="cz" type="text" data-ans="'+esc(s)+'" placeholder="'+(vlevel===3?esc(s[0]):"＿")+'" style="width:'+(en ? s.length*0.65+1.6 : s.length*1.15+1.6)+'em" aria-label="填空" autocapitalize="off" autocomplete="off" spellcheck="false">';
+        else h += esc(s);
+      });
+      h += '</div><div class="row"><button class="btn" type="button" data-act="czCheck">检查答案</button><button class="btn-ghost" type="button" data-act="czShow">显示答案</button><button class="btn-ghost" type="button" data-act="czReset">重做</button></div>';
+    } else if(vmode === "recall"){
+      h += '<p class="sub">不看经文，把整节经文默写出来（标点和大小写可忽略）。检查后会标出漏写或写错的字。</p>';
+      h += '<textarea id="vRecall" class="vin" lang="'+(en?"en":"zh-CN")+'" style="min-height:96px" placeholder="在这里默写约翰福音15:5……" aria-label="默写金句"></textarea>';
+      h += '<div class="row" style="margin-top:8px"><button class="btn" type="button" data-act="rcCheck">检查默写</button></div><div id="vRes" aria-live="polite"></div><div id="vAtt">'+attemptsHtml()+'</div>';
+    } else if(vmode === "sort"){
+      if(!srt) srt = newSort();
+      h += '<div class="row" role="group" aria-label="排序难度">';
+      [1,2].forEach(function(l){ h += '<button class="day" type="button" data-sl="'+l+'" aria-pressed="'+(sortLv===l)+'">第'+l+'关 '+(l===1?"句子":"词组")+(v.sort[l]?' ✓':'')+'</button>'; });
+      h += '</div><p class="sub" style="margin-top:6px">点下面的片段，按经文的顺序一个一个放到上方；点上方的片段可以退回。</p>';
+      h += '<div class="srt-ans chips"'+(en?' lang="en"':'')+' aria-label="我的排序">';
+      srt.ans.forEach(function(x,i){ h += '<button class="chip'+(srt.bad[i]?' bad':'')+'" type="button" data-sid="'+x.id+'" data-where="ans">'+esc(x.t)+'</button>'; });
+      h += '</div><div class="chips"'+(en?' lang="en"':'')+' aria-label="待排片段">';
+      srt.pool.forEach(function(x){ h += '<button class="chip" type="button" data-sid="'+x.id+'" data-where="pool">'+esc(x.t)+'</button>'; });
+      h += '</div><div class="row"><button class="btn" type="button" data-act="srtCheck">检查顺序</button><button class="btn-ghost" type="button" data-act="srtReset">重新打乱</button></div>';
+    }
+    if(!VERS[vsel].builtin) h += '<div style="margin-top:14px"><button class="btn-ghost" type="button" data-act="editText">更换这个版本的经文</button></div>';
+    $("vBody").innerHTML = h;
+  }
+  function renderVerse(){
+    $("vVers").innerHTML = Object.keys(VERS).map(function(k){
+      return '<button class="day" type="button" data-ver="'+k+'" aria-pressed="'+(vsel===k)+'">'+VERS[k].name+'</button>';
+    }).join("");
+    $("vTabs").innerHTML = vtext(vsel) && !vedit ? [["pic","图画"],["read","① 读诵"],["sort","② 排序"],["cloze","③ 填空"],["recall","④ 默写"]].map(function(m){
+      return '<button class="day" type="button" data-vm="'+m[0]+'" aria-pressed="'+(vmode===m[0])+'">'+m[1]+'</button>';
+    }).join("") : "";
+    renderVBody(); renderVMeta(); updateBox();
+  }
+  function verseExport(lines){
+    Object.keys(VERS).forEach(function(k){
+      var b = VV(k), m = mastery(k), n = m.filter(function(x){return x.ok;}).length;
+      if(!n && !b.attempts.length && !Object.keys(b.reads).length) return;
+      lines.push("\n【金句背诵检查 约15:5 · " + VERS[k].name + "】达标 " + n + " / 5");
+      m.forEach(function(x){ lines.push("  " + (x.ok ? "✓ " : "○ ") + x.t); });
+      if(b.attempts.length) lines.push("  最近默写：" + b.attempts.slice(-5).map(function(x){return x.d + " " + x.acc + "%";}).join("；"));
+    });
+  }
+  function lcs(a, b){
+    var n = a.length, m = b.length, dp = [], i, j;
+    for(i=0; i<=n; i++){ dp.push(new Array(m+1).fill(0)); }
+    for(i=1; i<=n; i++) for(j=1; j<=m; j++) dp[i][j] = a[i-1]===b[j-1] ? dp[i-1][j-1]+1 : Math.max(dp[i-1][j], dp[i][j-1]);
+    var mask = new Array(m).fill(false); i = n; j = m;
+    while(i>0 && j>0){
+      if(a[i-1]===b[j-1]){ mask[j-1] = true; i--; j--; }
+      else if(dp[i-1][j] >= dp[i][j-1]) i--; else j--;
+    }
+    return {mask:mask, n:dp[n][m]};
+  }
+  // ===== 图画记忆 =====
+  var PHR7 = phrases(VERSES["约15:5"].text);
+  var PL = [null,{x:20,y:470,w:150},{x:225,y:190,w:156},{x:250,y:420,w:176},{x:250,y:490,w:176},{x:455,y:316,w:176},{x:480,y:420,w:160},{x:480,y:468,w:170}];
+  var LPATH = "M0 0 C-10 -18 -34 -18 -36 0 C-44 -2 -50 10 -40 16 C-46 26 -34 36 -24 28 C-22 40 -6 44 0 30 C6 44 22 40 24 28 C34 36 46 26 40 16 C50 10 44 -2 36 0 C34 -18 10 -18 0 0Z";
+  var CIR = [[-9,22],[9,22],[-18,38],[0,38],[18,38],[-9,54],[9,54],[0,69]];
+  function leaf(x, y, r, s, sym, dl){
+    return '<g transform="translate('+x+' '+y+') rotate('+r+') scale('+s+')"><use class="sway" href="#'+sym+'" y="-14" style="animation-delay:-'+dl+'s"/></g>';
+  }
+  function cluster(x, y, r, s, dl){
+    return '<g transform="translate('+x+' '+y+') rotate('+r+') scale('+s+')"><use class="bob" href="#cl" style="animation-delay:-'+dl+'s"/></g>';
+  }
+  function picSvg(){
+    var rec = picMode === "recall", i, p, L = "", cl = "";
+    for(i=1; i<=7; i++){
+      p = PL[i];
+      L += '<g class="lbl" data-i="'+i+'" role="button" tabindex="0" aria-label="第'+i+'句的标签"><rect x="'+p.x+'" y="'+p.y+'" width="'+p.w+'" height="34" rx="5"/>'
+        + '<text class="full" x="'+(p.x+p.w/2)+'" y="'+(p.y+22)+'" text-anchor="middle">'+i+' '+esc(PHR7[i-1])+'</text>'
+        + '<text class="num" x="'+(p.x+p.w/2)+'" y="'+(p.y+22)+'" text-anchor="middle">'+i+' 想一想</text></g>';
+    }
+    CIR.forEach(function(c){ cl += '<circle cx="'+c[0]+'" cy="'+c[1]+'" r="9.5" fill="url(#gG)"/><ellipse cx="'+(c[0]-3.5)+'" cy="'+(c[1]-3.5)+'" rx="2.8" ry="1.8" fill="#fff" opacity=".6"/>'; });
+    var defs = '<defs>'
+      + '<marker id="pa" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M2 1L8 5L2 9" fill="none" stroke="#6b4a2b" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></marker>'
+      + '<linearGradient id="gSky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6fc0ee"/><stop offset=".6" stop-color="#cdeefa"/><stop offset="1" stop-color="#fff4d6"/></linearGradient>'
+      + '<radialGradient id="gSun"><stop offset="0" stop-color="#fff9c4"/><stop offset=".45" stop-color="#ffd54a"/><stop offset="1" stop-color="#ffd54a" stop-opacity="0"/></radialGradient>'
+      + '<linearGradient id="gH1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9ad67a"/><stop offset="1" stop-color="#5fae4d"/></linearGradient>'
+      + '<linearGradient id="gH2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#74c35c"/><stop offset="1" stop-color="#4a9a3f"/></linearGradient>'
+      + '<linearGradient id="gGnd" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8a6a3f"/><stop offset="1" stop-color="#5e4224"/></linearGradient>'
+      + '<linearGradient id="gTr" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#4a2c14"/><stop offset=".45" stop-color="#9a6a3a"/><stop offset="1" stop-color="#5a3519"/></linearGradient>'
+      + '<linearGradient id="gBr" gradientUnits="userSpaceOnUse" x1="211" y1="370" x2="560" y2="195"><stop offset="0" stop-color="#5a3519"/><stop offset="1" stop-color="#9a6a3a"/></linearGradient>'
+      + '<linearGradient id="gBd" gradientUnits="userSpaceOnUse" x1="490" y1="566" x2="625" y2="526"><stop offset="0" stop-color="#8c7648"/><stop offset="1" stop-color="#b59a6a"/></linearGradient>'
+      + '<linearGradient id="gLA" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#b5e86f"/><stop offset="1" stop-color="#3f8f2f"/></linearGradient>'
+      + '<linearGradient id="gLB" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#9bd95f"/><stop offset="1" stop-color="#2f7a28"/></linearGradient>'
+      + '<linearGradient id="gLD" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e0bd78"/><stop offset="1" stop-color="#8c6a34"/></linearGradient>'
+      + '<radialGradient id="gG" cx=".35" cy=".3" r=".8"><stop offset="0" stop-color="#e0b3ff"/><stop offset=".5" stop-color="#8a45c2"/><stop offset="1" stop-color="#3b1766"/></radialGradient>'
+      + '<path id="lp" d="'+LPATH+'"/><path id="lv" d="M0 0 L0 30 M0 8 L-24 -4 M0 8 L24 -4 M0 18 L-30 20 M0 18 L30 20"/>'
+      + '<g id="lfA"><use href="#lp" fill="url(#gLA)" stroke="#2f6a22" stroke-width="1.4"/><use href="#lv" fill="none" stroke="#2f6a22" stroke-width="1" opacity=".55"/></g>'
+      + '<g id="lfB"><use href="#lp" fill="url(#gLB)" stroke="#2a5f1f" stroke-width="1.4"/><use href="#lv" fill="none" stroke="#2a5f1f" stroke-width="1" opacity=".55"/></g>'
+      + '<g id="lfD"><use href="#lp" fill="url(#gLD)" stroke="#6b4f22" stroke-width="1.4"/><use href="#lv" fill="none" stroke="#6b4f22" stroke-width="1" opacity=".5"/></g>'
+      + '<g id="cl"><path d="M0 -4 L0 14" stroke="#5a3519" stroke-width="3" fill="none"/>'+cl+'</g>'
+      + '</defs>';
+    var scene = '<rect width="680" height="620" fill="url(#gSky)"/>'
+      + '<g class="sun"><circle cx="70" cy="80" r="62" fill="url(#gSun)"/><circle cx="70" cy="80" r="26" fill="#ffe27a"/></g>'
+      + '<g class="cloud" fill="#fff" opacity=".92"><ellipse cx="480" cy="62" rx="34" ry="13"/><ellipse cx="510" cy="52" rx="28" ry="14"/><ellipse cx="545" cy="64" rx="30" ry="12"/></g>'
+      + '<g class="cloud" fill="#fff" opacity=".85" style="animation-delay:-8s"><ellipse cx="240" cy="40" rx="30" ry="11"/><ellipse cx="268" cy="34" rx="24" ry="12"/></g>'
+      + '<path d="M0 560 C80 470 180 470 260 530 C340 470 470 460 560 520 C610 480 650 480 680 500 L680 600 L0 600Z" fill="url(#gH1)"/>'
+      + '<path d="M0 582 C100 530 200 545 300 578 C400 535 520 545 680 578 L680 600 L0 600Z" fill="url(#gH2)"/>'
+      + '<rect x="0" y="585" width="680" height="35" fill="url(#gGnd)"/>'
+      + '<path d="M40 586 l4 -14 l5 14 M70 586 l3 -11 l5 11 M600 586 l4 -14 l5 14 M640 586 l3 -11 l5 11 M300 586 l4 -12 l5 12" fill="none" stroke="#4f9a3a" stroke-width="3" stroke-linecap="round"/>';
+    var part1 = '<g class="part" data-i="1" tabindex="0" role="button" aria-label="图画：树干">'
+      + '<path d="M185 590 C190 520 183 440 195 365 L227 365 C223 440 230 520 225 590 Z" fill="url(#gTr)"/>'
+      + '<path d="M196 585 C200 520 194 440 203 372 M214 585 C216 520 212 450 217 372 M206 575 C209 520 204 450 209 380" fill="none" stroke="#2f1a0a" stroke-width="2" opacity=".45" stroke-linecap="round"/>'
+      + '<path d="M185 590 C170 588 158 592 146 598 M225 590 C240 588 252 592 264 598" fill="none" stroke="#5a3519" stroke-width="7" stroke-linecap="round"/></g>';
+    var part2 = '<g class="part" data-i="2" tabindex="0" role="button" aria-label="图画：枝子">'
+      + '<path d="M211 370 C255 325 350 305 450 255 C490 235 520 215 560 195" fill="none" stroke="url(#gBr)" stroke-width="15" stroke-linecap="round"/>'
+      + '<path d="M300 300 C285 285 270 300 280 312 C288 322 298 312 292 305 M432 262 C447 245 467 255 460 270 C454 280 442 272 448 266" fill="none" stroke="#7bbf4f" stroke-width="2.4" stroke-linecap="round"/>'
+      + leaf(258,316,-25,.55,"lfA",0.4) + leaf(305,290,-20,.55,"lfB",1.4) + leaf(355,270,-18,.6,"lfA",2.2) + leaf(405,248,-18,.58,"lfB",0.9)
+      + leaf(455,228,-22,.6,"lfA",3) + leaf(510,203,-25,.58,"lfB",1.8) + leaf(556,176,-35,.55,"lfA",2.6) + leaf(262,354,35,.5,"lfB",3.4) + leaf(200,352,-50,.45,"lfA",1.1) + '</g>';
+    var part4 = '<g class="part" data-i="4" tabindex="0" role="button" aria-label="图画：流动的生命">'
+      + '<path d="M205 580 C205 500 200 430 205 380 C255 335 350 312 450 262 C490 242 520 222 556 200" fill="none" stroke="#000" stroke-opacity="0" stroke-width="24"/>'
+      + '<path class="sap" d="M205 580 C205 500 200 430 205 380 C255 335 350 312 450 262 C490 242 520 222 556 200" fill="none" stroke="#ffe27a" stroke-width="4" stroke-linecap="round"/></g>';
+    var part3 = '<g class="part" data-i="3" tabindex="0" role="button" aria-label="图画：枝子连在树上"><circle cx="213" cy="372" r="25" fill="rgba(255,213,74,.2)" stroke="#ffd54a" stroke-width="3" stroke-dasharray="5 4"/></g>';
+    var part5 = '<g class="part" data-i="5" tabindex="0" role="button" aria-label="图画：葡萄">' + cluster(335,304,0,1,0.3) + cluster(410,274,4,1.05,1.5) + cluster(510,222,-3,.98,2.4) + '</g>';
+    var part6 = '<g class="part" data-i="6" tabindex="0" role="button" aria-label="图画：断口"><circle cx="486" cy="566" r="20" fill="rgba(208,57,43,.14)" stroke="#d0392b" stroke-width="2" stroke-dasharray="4 3"/><path d="M478 558 L492 576 M488 553 L502 571" fill="none" stroke="#d0392b" stroke-width="3.4" stroke-linecap="round"/></g>';
+    var part7 = '<g class="part" data-i="7" tabindex="0" role="button" aria-label="图画：枯萎的断枝">'
+      + '<path d="M490 566 C530 552 575 548 625 526" fill="none" stroke="url(#gBd)" stroke-width="10" stroke-linecap="round"/>'
+      + leaf(525,556,150,.42,"lfD",0) + leaf(565,547,160,.45,"lfD",0) + leaf(602,534,170,.42,"lfD",0)
+      + '<g class="fall"><g transform="translate(535 470) rotate(40) scale(.4)"><use href="#lfD" y="-14"/></g></g></g>';
+    var leaders = '<g>'
+      + '<line class="ld" x1="170" y1="487" x2="188" y2="487" marker-end="url(#pa)"/>'
+      + '<line class="ld" x1="305" y1="224" x2="305" y2="288"/>'
+      + '<line class="ld" x1="250" y1="428" x2="232" y2="392" marker-end="url(#pa)"/>'
+      + '<line x1="338" y1="458" x2="338" y2="487" stroke="#6b4a2b" stroke-width="1.5" marker-start="url(#pa)" marker-end="url(#pa)"/>'
+      + '<line class="ld" x1="510" y1="316" x2="510" y2="302" marker-end="url(#pa)"/>'
+      + '<polyline class="ld" points="480,437 462,437 462,552 480,560"/><line class="ld" x1="480" y1="485" x2="462" y2="485"/></g>';
+    return '<svg id="vPic" class="pic'+(rec?' recall':'')+'" viewBox="0 0 680 620" role="group" aria-label="约翰福音15:5葡萄树记忆图">' + defs + scene + part1 + part2 + part4 + part3 + part5 + part6 + part7 + leaders + L + '</svg>';
+  }
+  function picTap(i){
+    var svg = $("vPic"); if(!svg) return;
+    var lbl = svg.querySelector('.lbl[data-i="'+i+'"]'), part = svg.querySelector('.part[data-i="'+i+'"]');
+    if(picMode === "recall") lbl.classList.toggle("on");
+    part.classList.add("hl"); setTimeout(function(){ part.classList.remove("hl"); }, 1500);
+  }
+  $("vBody").addEventListener("click", function(e){
+    var g = e.target.closest(".part,.lbl"); if(g && g.dataset.i) picTap(+g.dataset.i);
+  });
+  $("vBody").addEventListener("keydown", function(e){
+    if((e.key === "Enter" || e.key === " ") && e.target.matches && e.target.matches(".part,.lbl")){ e.preventDefault(); picTap(+e.target.dataset.i); }
+  });
+  $("verseMem").addEventListener("click", function(e){
+    var b = e.target.closest("button"); if(!b) return;
+    var a = b.dataset, v = VV();
+    if(a.ver){ vsel = a.ver; vedit = false; srt = null; vsay(""); renderVerse(); return; }
+    if(a.vm){ vmode = a.vm; vsay(""); renderVerse(); return; }
+    if(a.lv){ vlevel = +a.lv; vsay(""); renderVerse(); return; }
+    if(a.pm){ picMode = a.pm; vsay(""); renderVBody(); return; }
+    if(a.act === "picAll"){ $("vPic").querySelectorAll(".lbl").forEach(function(l){ l.classList.add("on"); }); return; }
+    if(a.act === "picDone"){ touch(); vsay("好！把图画和七句话连起来背，今天的练习已记录。"); renderVMeta(); return; }
+    if(a.sl){ sortLv = +a.sl; srt = null; vsay(""); renderVerse(); return; }
+    if(a.sid !== undefined){
+      var id = +a.sid, from = a.where === "pool" ? srt.pool : srt.ans, to = a.where === "pool" ? srt.ans : srt.pool;
+      var ix = from.findIndex(function(q){return q.id === id;});
+      if(ix >= 0) to.push(from.splice(ix,1)[0]);
+      srt.bad = {}; vsay(""); renderVBody(); return;
+    }
+    if(a.act === "srtCheck"){
+      if(srt.ans.length < srt.correct.length){ vsay("还有 "+(srt.correct.length-srt.ans.length)+" 个片段没放上去。"); return; }
+      var wrong = 0; srt.bad = {};
+      srt.ans.forEach(function(q,i){ if(q.t !== srt.correct[i]){ srt.bad[i] = 1; wrong++; } });
+      if(!wrong){ v.sort[sortLv] = true; touch(); vsay("顺序全对！"); renderVBody(); renderVMeta(); }
+      else { vsay("有 "+wrong+" 个位置不对，虚线标出的片段需要调整。"); renderVBody(); }
+    } else if(a.act === "srtReset"){ srt = null; vsay(""); renderVBody();
+    } else if(a.act === "saveText"){
+      var txt = $("vPaste").value.trim(), en = VERS[vsel].lang === "en";
+      if(txt.length < 10 || (en ? !/[A-Za-z]/.test(txt) : !/[\u3400-\u9fff]/.test(txt))){ vsay(en ? "请粘贴英文经文。" : "请粘贴中文经文。"); return; }
+      V().texts[vsel] = txt; vedit = false; saveState(); vsay("经文已保存在本机。"); renderVerse();
+    } else if(a.act === "editText"){ vedit = true; renderVerse();
+    } else if(a.act === "cancelEdit"){ vedit = false; renderVerse();
+    } else if(a.act === "read"){
+      v.reads[today()] = (v.reads[today()]||0) + 1; touch();
+      $("vReadN").textContent = "今天已读 "+v.reads[today()]+" / 3 遍";
+      vsay(v.reads[today()] >= 3 ? "今天的读诵已达标，继续做填空吧。" : "");
+      renderVMeta();
+    } else if(a.act === "czCheck"){
+      var ins = $("vBody").querySelectorAll(".cz"), ok = 0;
+      ins.forEach(function(inp){
+        var good = norm(inp.value) === norm(inp.dataset.ans);
+        inp.classList.toggle("ok", good); inp.classList.toggle("bad", !good); if(good) ok++;
+      });
+      if(ok === ins.length){
+        v.cloze[vlevel] = true; touch();
+        vsay("第"+vlevel+"关全部正确！");
+        $("vBody").querySelectorAll(".day[data-lv]").forEach(function(btn){ if(+btn.dataset.lv===vlevel && btn.textContent.indexOf("✓")<0) btn.textContent += " ✓"; });
+        renderVMeta();
+      } else vsay("答对 "+ok+" / "+ins.length+" 个，虚线空格需要再想一想。");
+    } else if(a.act === "czShow"){
+      $("vBody").querySelectorAll(".cz").forEach(function(inp){ inp.value = inp.dataset.ans; });
+      vsay("已显示答案。看完后点“重做”再试一次。");
+    } else if(a.act === "czReset"){ vsay(""); renderVBody();
+    } else if(a.act === "rcCheck"){
+      var typed = norm($("vRecall").value), full = vtext(vsel);
+      if(!typed){ vsay("请先默写再检查。"); return; }
+      var target = norm(full), r = lcs(typed, target), acc = Math.round(r.n / Math.max(typed.length, target.length) * 100), idx = 0, out = "";
+      for(var i=0; i<full.length; i++){
+        var ch = full[i];
+        if(!/[\p{L}\p{N}]/u.test(ch)){ out += esc(ch); continue; }
+        out += r.mask[idx] ? esc(ch) : '<span class="miss">'+esc(ch)+'</span>'; idx++;
+      }
+      var pass = typed === target;
+      v.attempts.push({d:today(), acc:acc}); v.attempts = v.attempts.slice(-20);
+      if(pass) v.passes[today()] = 1;
+      touch();
+      $("vRes").innerHTML = '<div class="rs"'+(VERS[vsel].lang==="en"?' lang="en"':'')+'>'+out+'</div><p class="sub" style="margin-top:6px">准确率 '+acc+'%'+(typed.length>target.length?"，多写了 "+(typed.length-target.length)+" 个字":"")+'。波浪线标出的是漏写或写错的字。</p>';
+      $("vAtt").innerHTML = attemptsHtml();
+      vsay(pass ? "完全正确！" : (acc >= 90 ? "很接近了，再默写一次试试。" : "再多读几遍，或先回到填空第3关练习。"));
+      renderVMeta();
+    }
+  });
+  $("vHide").addEventListener("click", function(){
+    var m = $("vtxt").classList.toggle("masked");
+    $("vHide").textContent = m ? "显示经文" : "遮住经文，凭记忆背";
+  });
+
+  // ===== Supabase 跨设备云端同步（Teams 邮箱登录） =====
+  var SUPABASE_URL = "https://ocuxnmdtrxlrtcmbicpd.supabase.co";
+  var SUPABASE_KEY = "sb_publishable_AHpE0BRcxAwv_uFCz_pHYA_od-63VoW";
+  var TABLE_NAME = "experiencing_god_progress";
+  var UNIT_ID = "unit1";
+  var META_KEY = "eg_unit1_sync_meta_v1";
+  var AUTH_KEY = "eg_unit1_sb_auth_v1";
+
+  var sb = null;
+  var currentSession = null;
+  var syncTimer = null;
+  var isSyncing = false;
+  var lastPullTs = 0;
+  var resendCooldown = 0;
+  var resendTimer = null;
+  var authMode = "otp";
+  var meta = loadMeta();
+
+  function loadMeta(){
+    try{
+      var rawMeta = localStorage.getItem(META_KEY);
+      if(rawMeta){
+        var pm = JSON.parse(rawMeta);
+        if(pm && typeof pm === "object"){
+          return {
+            dirty: !!pm.dirty,
+            localUpdatedAt: +pm.localUpdatedAt || 0,
+            lastSyncedAt: +pm.lastSyncedAt || 0,
+            userId: pm.userId || ""
+          };
+        }
+      }
+    }catch(e){}
+    return { dirty:false, localUpdatedAt:0, lastSyncedAt:0, userId:"" };
+  }
+  function saveMeta(){
+    try{ localStorage.setItem(META_KEY, JSON.stringify(meta)); }catch(e){}
+  }
+
+  function hasMeaningfulState(st){
+    if(!st || typeof st !== "object") return false;
+    if(st.d){
+      for(var dk in st.d){
+        if(Array.isArray(st.d[dk]) && st.d[dk].some(function(v){ return v > 0; })) return true;
+      }
+    }
+    if(st.notes){
+      for(var nk in st.notes){
+        if(st.notes[nk] && String(st.notes[nk]).trim()) return true;
+      }
+    }
+    if(st.verse){
+      if(st.verse.days && Object.keys(st.verse.days).length) return true;
+      if(st.verse.vs){
+        for(var vk in st.verse.vs){
+          var vb = st.verse.vs[vk];
+          if(!vb) continue;
+          if((vb.reads && Object.keys(vb.reads).length) ||
+             (vb.cloze && Object.keys(vb.cloze).length) ||
+             (vb.sort && Object.keys(vb.sort).length) ||
+             (vb.passes && Object.keys(vb.passes).length) ||
+             (vb.attempts && vb.attempts.length)) return true;
+        }
+      }
+    }
+    return false;
+  }
+
+  // Strip local-only pasted copyrighted Bible texts before uploading
+  function serializeForCloud(st, updatedAt){
+    var copyVerse = {};
+    if(st.verse){
+      copyVerse.days = st.verse.days || {};
+      copyVerse.vs = st.verse.vs || {};
+    }
+    return {
+      d: st.d || {},
+      notes: st.notes || {},
+      verse: copyVerse,
+      _updatedAt: updatedAt || Date.now()
+    };
+  }
+
+  function mergeStates(localSt, cloudSt, localTs, cloudTs){
+    var out = { d:{}, notes:{}, verse:{ days:{}, vs:{}, texts:(localSt.verse && localSt.verse.texts) || {} } };
+    var dKeys = {};
+    Object.keys(localSt.d || {}).forEach(function(k){ dKeys[k] = 1; });
+    Object.keys(cloudSt.d || {}).forEach(function(k){ dKeys[k] = 1; });
+    Object.keys(dKeys).forEach(function(k){
+      var la = (localSt.d && localSt.d[k]) || [];
+      var ca = (cloudSt.d && cloudSt.d[k]) || [];
+      var len = Math.max(la.length, ca.length);
+      var arr = [];
+      for(var i=0; i<len; i++) arr.push(Math.max(la[i]||0, ca[i]||0));
+      out.d[k] = arr;
+    });
+
+    var nKeys = {};
+    Object.keys(localSt.notes || {}).forEach(function(k){ nKeys[k] = 1; });
+    Object.keys(cloudSt.notes || {}).forEach(function(k){ nKeys[k] = 1; });
+    var preferLocal = localTs >= cloudTs;
+    Object.keys(nKeys).forEach(function(k){
+      var ln = (localSt.notes && localSt.notes[k]) || "";
+      var cn = (cloudSt.notes && cloudSt.notes[k]) || "";
+      if(!ln) out.notes[k] = cn;
+      else if(!cn) out.notes[k] = ln;
+      else out.notes[k] = preferLocal ? ln : cn;
+    });
+
+    var lv = localSt.verse || {}, cv = cloudSt.verse || {};
+    Object.assign(out.verse.days, cv.days || {}, lv.days || {});
+
+    var vKeys = {};
+    Object.keys(lv.vs || {}).forEach(function(k){ vKeys[k] = 1; });
+    Object.keys(cv.vs || {}).forEach(function(k){ vKeys[k] = 1; });
+    Object.keys(vKeys).forEach(function(k){
+      var lb = (lv.vs && lv.vs[k]) || {};
+      var cb = (cv.vs && cv.vs[k]) || {};
+      var mb = { reads:{}, cloze:{}, sort:{}, passes:{}, attempts:[] };
+      var rKeys = Object.assign({}, cb.reads || {}, lb.reads || {});
+      Object.keys(rKeys).forEach(function(d){
+        mb.reads[d] = Math.max((lb.reads && lb.reads[d]) || 0, (cb.reads && cb.reads[d]) || 0);
+      });
+      var clKeys = Object.assign({}, cb.cloze || {}, lb.cloze || {});
+      Object.keys(clKeys).forEach(function(lvKey){
+        mb.cloze[lvKey] = !!((lb.cloze && lb.cloze[lvKey]) || (cb.cloze && cb.cloze[lvKey]));
+      });
+      var sKeys = Object.assign({}, cb.sort || {}, lb.sort || {});
+      Object.keys(sKeys).forEach(function(slKey){
+        mb.sort[slKey] = !!((lb.sort && lb.sort[slKey]) || (cb.sort && cb.sort[slKey]));
+      });
+      Object.assign(mb.passes, cb.passes || {}, lb.passes || {});
+
+      var seen = {}, mergedAtt = [];
+      (cb.attempts || []).concat(lb.attempts || []).forEach(function(att){
+        if(!att || !att.d) return;
+        var key = att.d + ":" + att.acc;
+        if(!seen[key]){ seen[key] = 1; mergedAtt.push(att); }
+      });
+      mergedAtt.sort(function(a, b){ return a.d < b.d ? -1 : (a.d > b.d ? 1 : 0); });
+      mb.attempts = mergedAtt.slice(-20);
+      out.verse.vs[k] = mb;
+    });
+    return out;
+  }
+
+  function applyCloudPayload(cloudData){
+    var localTexts = (state.verse && state.verse.texts) ? state.verse.texts : {};
+    state = {
+      d: (cloudData && cloudData.d) ? cloudData.d : {},
+      notes: (cloudData && cloudData.notes) ? cloudData.notes : {},
+      verse: {
+        days: (cloudData && cloudData.verse && cloudData.verse.days) ? cloudData.verse.days : {},
+        vs: (cloudData && cloudData.verse && cloudData.verse.vs) ? cloudData.verse.vs : {},
+        texts: localTexts
+      }
+    };
+  }
+
+  function setSyncDot(kind, htmlText){
+    var dot = $("syncDot");
+    dot.className = "sync-dot" + (kind ? " " + kind : "");
+    $("syncLabel").innerHTML = htmlText;
+  }
+  function setSyncMsg(text, isErr){
+    var el = $("syncMsg");
+    el.textContent = text || "";
+    el.className = "sync-msg" + (isErr ? " err" : "");
+  }
+  function fmtTime(ts){
+    if(!ts) return "";
+    var d = new Date(ts);
+    return ("0"+d.getHours()).slice(-2) + ":" + ("0"+d.getMinutes()).slice(-2);
+  }
+  function updateAuthUI(){
+    var signedIn = !!(currentSession && currentSession.user);
+    $("syncToggleBtn").hidden = signedIn;
+    $("syncNowBtn").hidden = !signedIn;
+    $("syncOutBtn").hidden = !signedIn;
+    if(signedIn){
+      $("syncBody").hidden = true;
+      var email = esc(currentSession.user.email || "已登录账号");
+      var tail = meta.dirty ? " · 待同步" : (meta.lastSyncedAt ? " · 已同步 " + fmtTime(meta.lastSyncedAt) : " · 已登录");
+      setSyncDot(meta.dirty ? "busy" : "ok", '<span class="sync-email">' + email + '</span>' + tail);
+    } else if(!sb){
+      setSyncDot("err", "云端同步组件未加载 · 当前仅保存在本机");
+    } else {
+      setSyncDot("", "未登录 · 进度仅保存在本机");
+    }
+  }
+
+  function setAuthMode(mode){
+    authMode = mode;
+    document.querySelectorAll("#syncPanel [data-amode]").forEach(function(btn){
+      btn.setAttribute("aria-pressed", btn.dataset.amode === mode ? "true" : "false");
+    });
+    $("authOtpPane").hidden = (mode !== "otp");
+    $("authPwdPane").hidden = (mode !== "pwd");
+    setSyncMsg("");
+  }
+
+  function friendlyAuthError(err){
+    var msg = (err && err.message) ? err.message : String(err || "未知错误");
+    if(/rate limit|too many/i.test(msg)) return "发送过于频繁，请稍等 1 分钟后再试。";
+    if(/invalid login|invalid email or password/i.test(msg)) return "邮箱或密码不正确。";
+    if(/email not confirmed/i.test(msg)) return "邮箱尚未确认，请先打开验证邮件点击确认。";
+    if(/token has expired|invalid/i.test(msg)) return "验证码无效或已过期，请重新发送。";
+    if(/password should be at least/i.test(msg)) return "密码至少需要 6 位字符。";
+    if(/already registered/i.test(msg)) return "该邮箱已注册，请直接点“登录”。";
+    if(/failed to fetch|network/i.test(msg)) return "网络连接失败，请检查网络后重试。";
+    return msg;
+  }
+
+  async function pullAndMerge(forcePullOnly){
+    if(!sb || !currentSession || !currentSession.user || isSyncing) return;
+    isSyncing = true;
+    lastPullTs = Date.now();
+    var uid = currentSession.user.id;
+    var email = esc(currentSession.user.email || "");
+    setSyncDot("busy", '<span class="sync-email">' + email + '</span> · 同步中…');
+    try{
+      var res = await sb.from(TABLE_NAME).select("data, updated_at").eq("user_id", uid).maybeSingle();
+      if(res.error) throw res.error;
+      var sameUser = (!meta.userId || meta.userId === uid);
+      var localHas = sameUser && hasMeaningfulState(state);
+      var cloudRow = res.data;
+      var cloudData = cloudRow && cloudRow.data ? cloudRow.data : null;
+      var cloudHas = hasMeaningfulState(cloudData);
+      var cloudTs = cloudRow && cloudRow.updated_at ? Date.parse(cloudRow.updated_at) : 0;
+      if(cloudData && cloudData._updatedAt > cloudTs) cloudTs = cloudData._updatedAt;
+
+      if(cloudRow && (!sameUser || (!meta.dirty && (forcePullOnly || !localHas)))){
+        applyCloudPayload(cloudData);
+        meta.userId = uid;
+        meta.dirty = false;
+        meta.localUpdatedAt = cloudTs || Date.now();
+        meta.lastSyncedAt = Date.now();
+        saveMeta();
+        saveState({skipSync: true});
+        render();
+        renderVerse();
+        say("已从云端同步最新学习记录。");
+      } else if(cloudRow && sameUser && meta.dirty && !cloudHas){
+        isSyncing = false;
+        await pushCloud(true);
+        return;
+      } else if(cloudRow && sameUser && (meta.dirty || localHas)){
+        state = mergeStates(state, cloudData || {}, meta.localUpdatedAt || 0, cloudTs || 0);
+        meta.userId = uid;
+        meta.localUpdatedAt = Date.now();
+        saveMeta();
+        saveState({skipSync: true});
+        render();
+        renderVerse();
+        isSyncing = false;
+        await pushCloud(true);
+        return;
+      } else if(!cloudRow && localHas){
+        meta.userId = uid;
+        isSyncing = false;
+        await pushCloud(true);
+        return;
+      } else {
+        if(!sameUser){
+          applyCloudPayload({});
+          saveState({skipSync: true});
+          render();
+          renderVerse();
+        }
+        meta.userId = uid;
+        meta.dirty = false;
+        meta.lastSyncedAt = Date.now();
+        saveMeta();
+      }
+      updateAuthUI();
+    }catch(e){
+      setSyncDot("err", '<span class="sync-email">' + email + '</span> · 同步暂失败（已保存在本机）');
+    }finally{
+      isSyncing = false;
+    }
+  }
+
+  async function pushCloud(force){
+    if(!sb || !currentSession || !currentSession.user) return;
+    if(isSyncing && !force) return;
+    isSyncing = true;
+    var uid = currentSession.user.id;
+    var email = esc(currentSession.user.email || "");
+    var ts = meta.localUpdatedAt || Date.now();
+    setSyncDot("busy", '<span class="sync-email">' + email + '</span> · 保存到云端…');
+    try{
+      var payload = serializeForCloud(state, ts);
+      var res = await sb.from(TABLE_NAME).upsert({
+        user_id: uid,
+        unit_id: UNIT_ID,
+        data: payload
+      }, { onConflict: "user_id" });
+      if(res.error) throw res.error;
+      meta.userId = uid;
+      meta.dirty = false;
+      meta.lastSyncedAt = Date.now();
+      saveMeta();
+      updateAuthUI();
+    }catch(e){
+      meta.dirty = true;
+      saveMeta();
+      setSyncDot("err", '<span class="sync-email">' + email + '</span> · 离线已暂存，联网后自动同步');
+    }finally{
+      isSyncing = false;
+    }
+  }
+
+  onLocalSave = function(opts){
+    meta.dirty = true;
+    meta.localUpdatedAt = Date.now();
+    saveMeta();
+    if(!sb || !currentSession || !currentSession.user) return;
+    if(syncTimer){ clearTimeout(syncTimer); syncTimer = null; }
+    if(opts.immediate){
+      pushCloud(!!opts.force);
+    } else {
+      updateAuthUI();
+      var wait = opts.debounce || 350;
+      syncTimer = setTimeout(function(){ pushCloud(false); }, wait);
+    }
+  };
+
+  function startResendCooldown(){
+    resendCooldown = 60;
+    var btn = $("otpSendBtn");
+    btn.disabled = true;
+    btn.textContent = "已发送 (" + resendCooldown + "s)";
+    if(resendTimer) clearInterval(resendTimer);
+    resendTimer = setInterval(function(){
+      resendCooldown--;
+      if(resendCooldown <= 0){
+        clearInterval(resendTimer);
+        resendTimer = null;
+        btn.disabled = false;
+        btn.textContent = "重新发送";
+      } else {
+        btn.textContent = "已发送 (" + resendCooldown + "s)";
+      }
+    }, 1000);
+  }
+
+  $("syncToggleBtn").addEventListener("click", function(){
+    if(!sb){
+      $("syncBody").hidden = false;
+      setSyncMsg("云端同步库未加载（可能被网络拦截），当前仅支持本机保存。", true);
+      return;
+    }
+    $("syncBody").hidden = !$("syncBody").hidden;
+  });
+
+  $("syncPanel").addEventListener("click", function(e){
+    var m = e.target.closest("[data-amode]");
+    if(m) setAuthMode(m.dataset.amode);
+  });
+
+  $("otpSendBtn").addEventListener("click", async function(){
+    if(!sb) return;
+    var email = $("otpEmail").value.trim().toLowerCase();
+    if(!email || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){
+      setSyncMsg("请输入有效的 Teams 邮箱地址。", true);
+      return;
+    }
+    setSyncMsg("正在发送验证邮件…");
+    $("otpSendBtn").disabled = true;
+    try{
+      var redirectTo = window.location.origin + window.location.pathname;
+      var res = await sb.auth.signInWithOtp({
+        email: email,
+        options: { emailRedirectTo: redirectTo }
+      });
+      if(res.error) throw res.error;
+      $("otpVerifyRow").hidden = false;
+      setSyncMsg("验证邮件已发送至 " + email + "，请查收（也请留意垃圾邮件箱）。");
+      startResendCooldown();
+    }catch(e){
+      $("otpSendBtn").disabled = false;
+      setSyncMsg(friendlyAuthError(e), true);
+    }
+  });
+
+  $("otpVerifyBtn").addEventListener("click", async function(){
+    if(!sb) return;
+    var email = $("otpEmail").value.trim().toLowerCase();
+    var token = $("otpCode").value.replace(/\s+/g, "");
+    if(!email || !/^\d{6,8}$/.test(token)){
+      setSyncMsg("请输入邮件中的 6 位数字验证码。", true);
+      return;
+    }
+    setSyncMsg("正在验证…");
+    $("otpVerifyBtn").disabled = true;
+    try{
+      var res = await sb.auth.verifyOtp({ email: email, token: token, type: "email" });
+      if(res.error) throw res.error;
+      $("otpCode").value = "";
+      setSyncMsg("登录成功，正在同步……");
+    }catch(e){
+      setSyncMsg(friendlyAuthError(e), true);
+    }finally{
+      $("otpVerifyBtn").disabled = false;
+    }
+  });
+
+  $("pwdSignInBtn").addEventListener("click", async function(){
+    if(!sb) return;
+    var email = $("pwdEmail").value.trim().toLowerCase();
+    var password = $("pwdPass").value;
+    if(!email || !password){ setSyncMsg("请输入邮箱和密码。", true); return; }
+    setSyncMsg("正在登录…");
+    $("pwdSignInBtn").disabled = true;
+    try{
+      var res = await sb.auth.signInWithPassword({ email: email, password: password });
+      if(res.error) throw res.error;
+      $("pwdPass").value = "";
+      setSyncMsg("登录成功，正在同步……");
+    }catch(e){
+      setSyncMsg(friendlyAuthError(e), true);
+    }finally{
+      $("pwdSignInBtn").disabled = false;
+    }
+  });
+
+  $("pwdSignUpBtn").addEventListener("click", async function(){
+    if(!sb) return;
+    var email = $("pwdEmail").value.trim().toLowerCase();
+    var password = $("pwdPass").value;
+    if(!email || password.length < 6){ setSyncMsg("请输入有效邮箱和至少 6 位密码。", true); return; }
+    setSyncMsg("正在注册…");
+    $("pwdSignUpBtn").disabled = true;
+    try{
+      var redirectTo = window.location.origin + window.location.pathname;
+      var res = await sb.auth.signUp({
+        email: email,
+        password: password,
+        options: { emailRedirectTo: redirectTo }
+      });
+      if(res.error) throw res.error;
+      if(res.data && res.data.session){
+        setSyncMsg("注册并登录成功！");
+      } else {
+        setSyncMsg("注册成功！请去邮箱点击确认链接后再登录。");
+      }
+    }catch(e){
+      setSyncMsg(friendlyAuthError(e), true);
+    }finally{
+      $("pwdSignUpBtn").disabled = false;
+    }
+  });
+
+  $("syncNowBtn").addEventListener("click", function(){
+    if(meta.dirty) pushCloud(true);
+    else pullAndMerge(true);
+  });
+
+  $("syncOutBtn").addEventListener("click", async function(){
+    if(!sb) return;
+    if(syncTimer){ clearTimeout(syncTimer); syncTimer = null; }
+    try{ await sb.auth.signOut(); }catch(e){}
+    currentSession = null;
+    updateAuthUI();
+    say("已退出登录，当前记录仍保留在本机浏览器。");
+  });
+
+  window.addEventListener("online", function(){
+    if(currentSession && currentSession.user){
+      if(meta.dirty) pushCloud(false);
+      else pullAndMerge(false);
+    }
+  });
+  function refreshOnReturn(){
+    if(document.hidden || !currentSession || !currentSession.user) return;
+    if(meta.dirty){ pushCloud(false); return; }
+    if(Date.now() - lastPullTs > 15000) pullAndMerge(false);
+  }
+  window.addEventListener("focus", refreshOnReturn);
+  document.addEventListener("visibilitychange", refreshOnReturn);
+
+  function initSupabase(){
+    if(!window.supabase || !window.supabase.createClient){
+      updateAuthUI();
+      return;
+    }
+    try{
+      sb = window.supabase.createClient(SUPABASE_URL, SUPABASE_KEY, {
+        auth: {
+          storageKey: AUTH_KEY,
+          persistSession: true,
+          autoRefreshToken: true,
+          detectSessionInUrl: true
+        }
+      });
+    }catch(e){
+      updateAuthUI();
+      return;
+    }
+    var lastHandledUserId = "";
+    sb.auth.onAuthStateChange(function(event, session){
+      currentSession = session;
+      updateAuthUI();
+      if(event === "SIGNED_IN" && session && session.user){
+        if(lastHandledUserId !== session.user.id){
+          lastHandledUserId = session.user.id;
+          // Clear magic-link tokens from address bar if present
+          if(window.location.hash && window.location.hash.indexOf("access_token=") >= 0){
+            try{ history.replaceState(null, "", window.location.pathname + window.location.search); }catch(e){}
+          }
+          setTimeout(function(){ pullAndMerge(false); }, 0);
+        }
+      } else if(event === "SIGNED_OUT"){
+        lastHandledUserId = "";
+      }
+    });
+    sb.auth.getSession().then(function(res){
+      var session = res && res.data ? res.data.session : null;
+      currentSession = session;
+      updateAuthUI();
+      if(session && session.user && lastHandledUserId !== session.user.id){
+        lastHandledUserId = session.user.id;
+        pullAndMerge(false);
+      }
+    }).catch(function(){
+      updateAuthUI();
+    });
+  }
+
+  loadState();
+  render();
+  renderVerse();
+  initSupabase();
+})();
+</script>
+</body>
+</html>
